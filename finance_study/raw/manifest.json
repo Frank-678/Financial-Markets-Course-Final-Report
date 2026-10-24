@@ -1,0 +1,247 @@
+{
+  "yahoo_2330.TW": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/2330.TW?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_2330.TW.json",
+    "bytes": 272192,
+    "sha256": "661f3416017463f2fa660605a577fb857bba53640a70dc1d80e1522b9ee0a8a8",
+    "retrieved_utc": "2026-10-23T10:53:02.775228+00:00"
+  },
+  "yahoo_SPY": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_SPY.json",
+    "bytes": 446749,
+    "sha256": "21af12c01e4f8cc0994dd5367d998ec1876096c35c24abf524d8fe5680f5e8a3",
+    "retrieved_utc": "2026-10-23T10:53:02.802392+00:00"
+  },
+  "yahoo_SOXX": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_SOXX.json",
+    "bytes": 446820,
+    "sha256": "a00556964dcac04e023d4b804417814b91a6f95a7cec250cf31483041f10e97a",
+    "retrieved_utc": "2026-10-23T10:53:02.826574+00:00"
+  },
+  "yahoo_TSM": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_TSM.json",
+    "bytes": 439627,
+    "sha256": "9cbf9d230770d4595a311da26fa86589490f31e7c6ea7379a009db43cc376fcc",
+    "retrieved_utc": "2026-10-23T10:53:02.852903+00:00"
+  },
+  "treasury_2010": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2010-01-01&endDate=2010-12-31",
+    "file": "raw/treasury_2010.json",
+    "bytes": 2035091,
+    "sha256": "0ba585ec4a4c80edb2f3facd2b389f62e013a79a2120812bb3bd3eb606d1f14d",
+    "retrieved_utc": "2026-10-23T10:53:05.217020+00:00"
+  },
+  "treasury_2011": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2011-01-01&endDate=2011-12-31",
+    "file": "raw/treasury_2011.json",
+    "bytes": 1798199,
+    "sha256": "41a19e30179d445836ed76f2d754979409dd31e63cb5d08f361ab84c87d2e50b",
+    "retrieved_utc": "2026-10-23T10:53:05.680015+00:00"
+  },
+  "treasury_2012": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2012-01-01&endDate=2012-12-31",
+    "file": "raw/treasury_2012.json",
+    "bytes": 1804461,
+    "sha256": "268b17425bc24745c9d9fcbeb03a3971a5d5723764d1a6b7f9119327df04f2c2",
+    "retrieved_utc": "2026-10-23T10:53:05.824243+00:00"
+  },
+  "treasury_2013": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2013-01-01&endDate=2013-12-31",
+    "file": "raw/treasury_2013.json",
+    "bytes": 1782181,
+    "sha256": "d17aea06b7668f22f8f40e5de701427347943886088d87acad9f489948c2aa92",
+    "retrieved_utc": "2026-10-23T10:53:06.216143+00:00"
+  },
+  "yahoo_NVDA": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_NVDA.json",
+    "bytes": 462146,
+    "sha256": "29126f4395764de224fc56c335d89fd5170c8f2b98b08f4c6d17be0374b3a36a",
+    "retrieved_utc": "2026-10-23T10:53:10.646365+00:00"
+  },
+  "yahoo_ASML": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASML?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_ASML.json",
+    "bytes": 430408,
+    "sha256": "809f8bc8e64d1fad38df3f822585c51e83703fdf887337ec54a4f3df45fd887f",
+    "retrieved_utc": "2026-10-23T10:53:10.761067+00:00"
+  },
+  "yahoo_ZN_F": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZN%3DF?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_ZN_F.json",
+    "bytes": 276280,
+    "sha256": "588b82d07363034b3ee0472d80f8e056cb7537b7adaf1e82b9c723852fccdf1a",
+    "retrieved_utc": "2026-10-23T10:53:10.809960+00:00"
+  },
+  "yahoo_IEF": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_IEF.json",
+    "bytes": 447324,
+    "sha256": "ed1d682a4195e55154a1735e198ae51c4ed6ef01dad7282e2ad3782ab8d44f12",
+    "retrieved_utc": "2026-10-23T10:53:10.828074+00:00"
+  },
+  "treasury_2016": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2016-01-01&endDate=2016-12-31",
+    "file": "raw/treasury_2016.json",
+    "bytes": 1777387,
+    "sha256": "d32676b45ee22456a8cd1cc78e1a1f611393e2ef2cebb7de32ad9c0c8f5be45c",
+    "retrieved_utc": "2026-10-23T10:53:12.064773+00:00"
+  },
+  "treasury_2015": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2015-01-01&endDate=2015-12-31",
+    "file": "raw/treasury_2015.json",
+    "bytes": 1856687,
+    "sha256": "ccc5d87c415990ad4bad22a4b663c26c5078590400d2050a67070aee5aad66d5",
+    "retrieved_utc": "2026-10-23T10:53:12.299982+00:00"
+  },
+  "treasury_2017": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2017-01-01&endDate=2017-12-31",
+    "file": "raw/treasury_2017.json",
+    "bytes": 1872891,
+    "sha256": "562d368d46df3520745d0aa983d64e3bc171c4a771c98e72e2fde9cf0f0ad059",
+    "retrieved_utc": "2026-10-23T10:53:12.326826+00:00"
+  },
+  "treasury_2014": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2014-01-01&endDate=2014-12-31",
+    "file": "raw/treasury_2014.json",
+    "bytes": 1823411,
+    "sha256": "cde7f8ab0f7c3f4a990f991a977b65ebbfe11c3f52ba9ba5428f44242baae8f3",
+    "retrieved_utc": "2026-10-23T10:53:12.357907+00:00"
+  },
+  "fred_DGS10": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DGS10.download",
+    "bytes": 66103,
+    "sha256": "536c7e41cb6ae3bcb3cc934ecfbce899eb1feb81ce202ad73956ea5fa993c244",
+    "retrieved_utc": "2026-10-23T10:53:16.872809+00:00"
+  },
+  "fred_DGS30": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DGS30.download",
+    "bytes": 66103,
+    "sha256": "32d574b148f9f8619ed066444a6bd4bd2212c616ad378963b3134f20d6b7c4b3",
+    "retrieved_utc": "2026-10-23T10:53:16.963591+00:00"
+  },
+  "fred_DGS2": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DGS2.download",
+    "bytes": 66102,
+    "sha256": "a773541a0518075dd4c2e565804d1d0c6a03a3de20e0c6baf445ea5babb7af98",
+    "retrieved_utc": "2026-10-23T10:53:17.080011+00:00"
+  },
+  "fred_DGS5": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DGS5.download",
+    "bytes": 66102,
+    "sha256": "e5f60b3d685bed44b53447ddaf2220cc567bbcf7e45ead56f5cd1611fd9484e8",
+    "retrieved_utc": "2026-10-23T10:53:17.323963+00:00"
+  },
+  "treasury_2019": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2019-01-01&endDate=2019-12-31",
+    "file": "raw/treasury_2019.json",
+    "bytes": 2208408,
+    "sha256": "ac8e780321c42b1e1bf518f2c96a441c5689570ed13f42b61132da5ed02e3eee",
+    "retrieved_utc": "2026-10-23T10:53:19.050411+00:00"
+  },
+  "treasury_2018": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2018-01-01&endDate=2018-12-31",
+    "file": "raw/treasury_2018.json",
+    "bytes": 1906830,
+    "sha256": "a8025ea881cee69663ce08f83ea07ac1ce4df69f9d63601d2a5b7510b568b2e4",
+    "retrieved_utc": "2026-10-23T10:53:19.128658+00:00"
+  },
+  "treasury_2021": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2021-01-01&endDate=2021-12-31",
+    "file": "raw/treasury_2021.json",
+    "bytes": 3018036,
+    "sha256": "5280bd04f0105206ecb691545a52dc33ee2f92d7f733c9ee4aa3997015bbc03f",
+    "retrieved_utc": "2026-10-23T10:53:19.229521+00:00"
+  },
+  "treasury_2020": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2020-01-01&endDate=2020-12-31",
+    "file": "raw/treasury_2020.json",
+    "bytes": 3393923,
+    "sha256": "6db65f293a61698006a4e8ae94bcc72aa40c108c2f28e61fd428a3a0a172e735",
+    "retrieved_utc": "2026-10-23T10:53:19.488123+00:00"
+  },
+  "fred_DEXTAUS": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DEXTAUS.download",
+    "bytes": 78108,
+    "sha256": "b74b83a3647fb32b2747de9e54acc4262bc7d493dd5b096faaed47eca5443062",
+    "retrieved_utc": "2026-10-23T10:53:22.212600+00:00"
+  },
+  "fred_DFEDTARU": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DFEDTARU.download",
+    "bytes": 93530,
+    "sha256": "0161e3ad53fc8a0eb558b5aef643b65f2f7dbfe358b2ce8f007e1b8050a27bcd",
+    "retrieved_utc": "2026-10-23T10:53:22.476139+00:00"
+  },
+  "fred_DFEDTARL": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DFEDTARL.download",
+    "bytes": 93530,
+    "sha256": "c9d47c21213630d261f86bab42992e64a3d2b2b52d87a845bf4bae5794e1bc20",
+    "retrieved_utc": "2026-10-23T10:53:22.815882+00:00"
+  },
+  "fred_DFF": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DFF.download",
+    "bytes": 93525,
+    "sha256": "636c5f12244984d74c2bb2c762e6b71734b9d80db4119bb495c1899a713bc2af",
+    "retrieved_utc": "2026-10-23T10:53:22.857450+00:00"
+  },
+  "treasury_2025": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2025-01-01&endDate=2025-12-31",
+    "file": "raw/treasury_2025.json",
+    "bytes": 2987321,
+    "sha256": "ae58340f378642d1418d90021b1e56015e16f7a39f4c0d23fcdb451614fd5e89",
+    "retrieved_utc": "2026-10-23T10:53:23.134239+00:00"
+  },
+  "treasury_2022": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2022-01-01&endDate=2022-12-31",
+    "file": "raw/treasury_2022.json",
+    "bytes": 2573493,
+    "sha256": "f06f5e83583b3c2329b70102cb0e1141dff19ec6e34b91988848ccd433e4807c",
+    "retrieved_utc": "2026-10-23T10:53:23.215237+00:00"
+  },
+  "treasury_2023": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2023-01-01&endDate=2023-12-31",
+    "file": "raw/treasury_2023.json",
+    "bytes": 2897383,
+    "sha256": "eb105e53cdeec5e5b136622bdb10ad488dba33982d3e1616f152130cbc13f779",
+    "retrieved_utc": "2026-10-23T10:53:23.416188+00:00"
+  },
+  "treasury_2024": {
+    "url": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&startDate=2024-01-01&endDate=2024-12-31",
+    "file": "raw/treasury_2024.json",
+    "bytes": 3006168,
+    "sha256": "865dc2f0be8a66b7fd399b2a1b91b80d67badb557efb7a7e7105949035f9e997",
+    "retrieved_utc": "2026-10-23T10:53:24.336810+00:00"
+  },
+  "fred_WALCL": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_WALCL.download",
+    "bytes": 15888,
+    "sha256": "a31b46c303a62d5ffe5237884b5ff8db0abcab3352c337ba14e961693509aa6c",
+    "retrieved_utc": "2026-10-23T10:53:28.635865+00:00"
+  },
+  "fred_SOFR": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_SOFR.download",
+    "bytes": 32026,
+    "sha256": "fc79d89033a9df9cfd51763b77a6f04e223d9294842efc0084a2f2524a0a98c6",
+    "retrieved_utc": "2026-10-23T10:53:28.806302+00:00"
+  },
+  "fred_DTB3": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DTB3.download",
+    "bytes": 66110,
+    "sha256": "87a720f7c485929038db6591ae6a77a55cfe7c03097eeff5a88f73cac7740556",
+    "retrieved_utc": "2026-10-23T10:53:29.093445+00:00"
+  }
+}

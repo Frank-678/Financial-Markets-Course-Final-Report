@@ -1,0 +1,324 @@
+{
+  "ref_auction_faq": {
+    "url": "https://www.treasurydirect.gov/help-center/faqs/auction-faqs/",
+    "file": "raw/ref_auction_faq.html",
+    "bytes": 39081,
+    "sha256": "2f7d79ff013a36e5da1ad40630d94e5f07908784d2634f178c7e5187468159af",
+    "retrieved_utc": "2026-10-23T11:07:24.880520+00:00"
+  },
+  "ref_auction_rules": {
+    "url": "https://www.treasurydirect.gov/help-center/faqs/additional-auction-related-faqs/",
+    "file": "raw/ref_auction_rules.html",
+    "bytes": 46431,
+    "sha256": "89b6ca336d54284060c1b4160299a0275323be3408d44fae023bc8c7fca4ec9d",
+    "retrieved_utc": "2026-10-23T11:07:24.880971+00:00"
+  },
+  "ref_auction_how": {
+    "url": "https://www.treasurydirect.gov/auctions/how-auctions-work/",
+    "file": "raw/ref_auction_how.html",
+    "bytes": 31458,
+    "sha256": "d8e4fe7285a61e2f8289ee1e3b6ab3905a3a5ceff7c9c1db32bdaa3aa516e1a9",
+    "retrieved_utc": "2026-10-23T11:07:24.883692+00:00"
+  },
+  "ref_treasury_pricing": {
+    "url": "https://www.treasurydirect.gov/marketable-securities/understanding-pricing/",
+    "file": "raw/ref_treasury_pricing.html",
+    "bytes": 31683,
+    "sha256": "35ef1f43f78687e254fd8b6c2f7dcad7beb61bb11929d59cdf9945300c7a6cdf",
+    "retrieved_utc": "2026-10-23T11:07:24.893342+00:00"
+  },
+  "ref_uniform1998": {
+    "url": "https://home.treasury.gov/system/files/276/update-of-the-treasury-experience-october-1998.pdf",
+    "file": "raw/ref_uniform1998.pdf",
+    "bytes": 347112,
+    "sha256": "93280caa11f202ee28f49bf6e293d1aa49ec2ca7719c5a150099d5b46234f5b7",
+    "retrieved_utc": "2026-10-23T11:07:24.893646+00:00"
+  },
+  "ref_iorb": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/iorb-faqs.htm",
+    "file": "raw/ref_iorb.html",
+    "bytes": 95894,
+    "sha256": "c91514131a756fc12a62841afc1d2f6fd8a1a298bf8d4b0d42f90fd36aedd506",
+    "retrieved_utc": "2026-10-23T11:07:24.895714+00:00"
+  },
+  "ref_policy_implementation": {
+    "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation",
+    "file": "raw/ref_policy_implementation.html",
+    "bytes": 125312,
+    "sha256": "b39d7c16074a6330201e9e6aa8f48f80b631778af0946937d6608baf22a0c5a9",
+    "retrieved_utc": "2026-10-23T11:07:24.896163+00:00"
+  },
+  "ref_uniform1995": {
+    "url": "https://home.treasury.gov/system/files/276/uniform-price-auctions-evaluation-october-1995.pdf",
+    "file": "raw/ref_uniform1995.pdf",
+    "bytes": 413772,
+    "sha256": "bcf83417e277960e41cb657e6b01ef883fb8569af381c398c647516265cfee3b",
+    "retrieved_utc": "2026-10-23T11:07:24.896849+00:00"
+  },
+  "ref_onrrp": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/overnight-reverse-repurchase-agreements.htm",
+    "file": "raw/ref_onrrp.html",
+    "bytes": 78569,
+    "sha256": "5bba4eca346f4bf04144420d5e72b808416f9e67c35b9828bf1a2cf58fd69228",
+    "retrieved_utc": "2026-10-23T11:07:24.896936+00:00"
+  },
+  "ref_fomc_calendar": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "file": "raw/ref_fomc_calendar.html",
+    "bytes": 164813,
+    "sha256": "219ad6b5822d73cb5e8efa7fab354e02c42b4846d1427283780a8f470afb5085",
+    "retrieved_utc": "2026-10-23T11:07:24.897485+00:00"
+  },
+  "ref_effr": {
+    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+    "file": "raw/ref_effr.html",
+    "bytes": 106727,
+    "sha256": "1c2b51e7824f9f4addac0ae392806cbf00bf2f2b1bda625535a8fd902b49b7f7",
+    "retrieved_utc": "2026-10-23T11:07:24.897998+00:00"
+  },
+  "ref_sofr": {
+    "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+    "file": "raw/ref_sofr.html",
+    "bytes": 107277,
+    "sha256": "b02d61f17509e7979f049fd0cb376eb2b5433cc21593a81c39e86a1924f1c417",
+    "retrieved_utc": "2026-10-23T11:07:24.898100+00:00"
+  },
+  "ref_policy_surprises": {
+    "url": "https://www.frbsf.org/research-and-insights/data-and-indicators/monetary-policy-surprises/",
+    "file": "raw/ref_policy_surprises.html",
+    "bytes": 112711,
+    "sha256": "0d0d495b0551af875c69275e0d4d878ab9a279d6bc163a0df7e7b346c5091aa0",
+    "retrieved_utc": "2026-10-23T11:07:24.902609+00:00"
+  },
+  "ref_fed_treasuries": {
+    "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities",
+    "file": "raw/ref_fed_treasuries.html",
+    "bytes": 111548,
+    "sha256": "dfbd8949194beb4aa8cae7dddad3209945f0aa675c9ed5832b3606f7ecb6b572",
+    "retrieved_utc": "2026-10-23T11:07:24.905737+00:00"
+  },
+  "ref_gss": {
+    "url": "https://www.federalreserve.gov/pubs/feds/2004/200466/200466pap.pdf",
+    "file": "raw/ref_gss.pdf",
+    "bytes": 612120,
+    "sha256": "4b643f650f39cba24957d05dba10627d3eae53024c496345789e7c3ddc14ce9a",
+    "retrieved_utc": "2026-10-23T11:07:24.908433+00:00"
+  },
+  "ref_bernanke_kuttner": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr174.pdf",
+    "file": "raw/ref_bernanke_kuttner.pdf",
+    "bytes": 322778,
+    "sha256": "6c01453930c6a5c3e7a1c9e7c7e1356b9a8a86207f397f2d556a69e25a9afa8c",
+    "retrieved_utc": "2026-10-23T11:07:24.911939+00:00"
+  },
+  "ref_phillot": {
+    "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20210243",
+    "file": "raw/ref_phillot.html",
+    "bytes": 30377,
+    "sha256": "8b8e0f15f80101e67e06d90d4ec23b26fed07ab8766e59a1df2d816a2f858a1b",
+    "retrieved_utc": "2026-10-23T11:07:24.913452+00:00"
+  },
+  "ref_long_rates_equity": {
+    "url": "https://www.federalreserve.gov/pubs/feds/2013/201315/index.html",
+    "file": "raw/ref_long_rates_equity.html",
+    "bytes": 59305,
+    "sha256": "507aaa0ab16fd9041ca63f0acac9afb990a4938e430d6afe24216984ea813f44",
+    "retrieved_utc": "2026-10-23T11:07:24.913583+00:00"
+  },
+  "ref_auction_strategy": {
+    "url": "https://home.treasury.gov/system/files/276/paper-3-hortacsu-bid-shading-and-bidder-surplus.pdf",
+    "file": "raw/ref_auction_strategy.pdf",
+    "bytes": 670494,
+    "sha256": "e2236f1a13ca35cd27286add4f96c4c45c6c6ba89bfe3d2598c66f7dce6153c6",
+    "retrieved_utc": "2026-10-23T11:07:24.917069+00:00"
+  },
+  "ref_bauer_swanson": {
+    "url": "https://www.michaeldbauer.com/files/mps.pdf",
+    "file": "raw/ref_bauer_swanson.pdf",
+    "bytes": 939778,
+    "sha256": "ee9ca47165c75bf383d719148f81fce937ed0b43d2845527228316d05ef833e3",
+    "retrieved_utc": "2026-10-23T11:07:24.922847+00:00"
+  },
+  "ref_fedfutures_rules": {
+    "url": "https://www.cmegroup.com/rulebook/CBOT/III/22.pdf",
+    "file": "raw/ref_fedfutures_rules.pdf",
+    "bytes": 124265,
+    "sha256": "9cf7339813194ed06a1dfc7471b0db08be6261df6b507a0b556fa4cef05c04d0",
+    "retrieved_utc": "2026-10-23T11:07:24.927067+00:00"
+  },
+  "ref_fedfutures": {
+    "url": "https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.html",
+    "file": "raw/ref_fedfutures.html",
+    "bytes": 262113,
+    "sha256": "3d9078631a5af72ca8042fb3e461e2c355e834e10a00a41d71b440d184ee22a8",
+    "retrieved_utc": "2026-10-23T11:07:24.928201+00:00"
+  },
+  "ref_treasury_basis": {
+    "url": "https://www.cmegroup.com/education/courses/introduction-to-treasuries/the-basics-of-treasuries-basis",
+    "file": "raw/ref_treasury_basis.html",
+    "bytes": 13966,
+    "sha256": "428241e1418225c7a9a55c283469aead71294ca4e4cb30eaa1e7dc3d91734bde",
+    "retrieved_utc": "2026-10-23T11:07:24.930828+00:00"
+  },
+  "ref_tsmc_faq": {
+    "url": "https://investor.tsmc.com/english/faq",
+    "file": "raw/ref_tsmc_faq.html",
+    "bytes": 207319,
+    "sha256": "2b461ddf1107a07fe8e3e3ec1c42959a66da990bffcfa7518dc1e213f8559c4e",
+    "retrieved_utc": "2026-10-23T11:07:24.939966+00:00"
+  },
+  "ref_tsmc2024": {
+    "url": "https://investor.tsmc.com/sites/ir/sec-filings/2024%2020-F.pdf",
+    "file": "raw/ref_tsmc2024.pdf",
+    "bytes": 831280,
+    "sha256": "dc37665780c64c3f3284f3f5fe0911ba67208f43a05b43f3ada66cb4013dd480",
+    "retrieved_utc": "2026-10-23T11:07:24.941722+00:00"
+  },
+  "ref_tsmc2023": {
+    "url": "https://investor.tsmc.com/static/annualReports/2023/english/index.html",
+    "file": "raw/ref_tsmc2023.html",
+    "bytes": 183647,
+    "sha256": "9f2b845ce0197ffae3894c9450707a63a21665108263a05b84bdc7c1043552dd",
+    "retrieved_utc": "2026-10-23T11:07:24.942551+00:00"
+  },
+  "ref_adr_sec": {
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88",
+    "file": "raw/ref_adr_sec.html",
+    "bytes": 48369,
+    "sha256": "a9415379354e4dadbaab318288f72b9b5f49671a8b96d0718767ccc5f5401f1f",
+    "retrieved_utc": "2026-10-23T11:07:24.943181+00:00"
+  },
+  "ref_newey_west": {
+    "url": "https://www.nber.org/papers/t0055",
+    "file": "raw/ref_newey_west.html",
+    "bytes": 87931,
+    "sha256": "1d2d5e42e60802acd857ec9927e1ccf54ca2b216ec25bf1791dc4173b6b9e051",
+    "retrieved_utc": "2026-10-23T11:07:24.943826+00:00"
+  },
+  "ref_holm": {
+    "url": "https://www.jstor.org/stable/4615733",
+    "file": "raw/ref_holm.html",
+    "bytes": 3038,
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "retrieved_utc": "2026-10-23T11:07:24.945132+00:00"
+  },
+  "ref_mackinlay": {
+    "url": "https://www.jstor.org/stable/2729691",
+    "file": "raw/ref_mackinlay.html",
+    "bytes": 3038,
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "retrieved_utc": "2026-10-23T11:07:24.945977+00:00"
+  },
+  "ref_auction_pressure": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1188.pdf",
+    "file": "raw/ref_auction_pressure.pdf",
+    "bytes": 3844475,
+    "sha256": "93f9b196946d3c41e9670052eb3d8d0fce30fb892f8f1553c1b469c05193095b",
+    "retrieved_utc": "2026-10-23T11:07:24.961933+00:00"
+  },
+  "ref_treasury_futures": {
+    "url": "https://www.cmegroup.com/education/files/understanding-treasury-futures.pdf",
+    "file": "raw/ref_treasury_futures.pdf",
+    "bytes": 1539394,
+    "sha256": "b157a0af56e816908323bec86643560e008a3c61d52b0aad0158e92a3ec342b4",
+    "retrieved_utc": "2026-10-23T11:07:24.970364+00:00"
+  },
+  "ref_tsmc2025": {
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf",
+    "file": "raw/ref_tsmc2025.pdf",
+    "bytes": 8077530,
+    "sha256": "993a65b9b91c1ebbb9935dad339430f070b02d9dd7ccbd1d5362f4bc1c681d80",
+    "retrieved_utc": "2026-10-23T11:07:25.073962+00:00"
+  },
+  "tsmc_revenue_2013": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2013",
+    "file": "raw/tsmc_revenue_2013.html",
+    "bytes": 196603,
+    "sha256": "8014266bf4f30932b5d2e3af10254fe569c19a9cacdf441b7f86c0170548a1ea",
+    "retrieved_utc": "2026-10-23T11:07:43.440730+00:00"
+  },
+  "tsmc_revenue_2014": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2014",
+    "file": "raw/tsmc_revenue_2014.html",
+    "bytes": 196605,
+    "sha256": "fd1689fa4699d19f6e7f5e2afc632e2d9b2fcab061710678586d42b77ad03f5c",
+    "retrieved_utc": "2026-10-23T11:07:43.457283+00:00"
+  },
+  "tsmc_revenue_2015": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2015",
+    "file": "raw/tsmc_revenue_2015.html",
+    "bytes": 196608,
+    "sha256": "70836e0f5d4d7e64e20477602246334f73921410f23915d883fd43f2f9d7a5cf",
+    "retrieved_utc": "2026-10-23T11:07:43.472705+00:00"
+  },
+  "tsmc_revenue_2016": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2016",
+    "file": "raw/tsmc_revenue_2016.html",
+    "bytes": 196606,
+    "sha256": "31f597ad3ae46092e19d26a335fda5b0709a51c7fb0ea319c243907a2979c879",
+    "retrieved_utc": "2026-10-23T11:07:43.483990+00:00"
+  },
+  "tsmc_revenue_2017": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2017",
+    "file": "raw/tsmc_revenue_2017.html",
+    "bytes": 196602,
+    "sha256": "79a002272b8302d5482c34fafe2612901dd3d254f70b01a691673da439e3fb97",
+    "retrieved_utc": "2026-10-23T11:07:43.491801+00:00"
+  },
+  "tsmc_revenue_2018": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2018",
+    "file": "raw/tsmc_revenue_2018.html",
+    "bytes": 196605,
+    "sha256": "e983ea0dad28d215e888363248f3d2381ce1b219b600fb12c1c6f41cd76be3e5",
+    "retrieved_utc": "2026-10-23T11:07:43.499506+00:00"
+  },
+  "tsmc_revenue_2019": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2019",
+    "file": "raw/tsmc_revenue_2019.html",
+    "bytes": 196385,
+    "sha256": "8e8737e48bf54d5e11a3cbd3501e9d9e5d669b00c9881b67a402938600b9f84b",
+    "retrieved_utc": "2026-10-23T11:07:43.507423+00:00"
+  },
+  "tsmc_revenue_2020": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2020",
+    "file": "raw/tsmc_revenue_2020.html",
+    "bytes": 196630,
+    "sha256": "b5ea60ceb57b736ece0e1a90ca310413cf994f13737429a19248b02b2aff3ae6",
+    "retrieved_utc": "2026-10-23T11:07:43.515819+00:00"
+  },
+  "tsmc_revenue_2021": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2021",
+    "file": "raw/tsmc_revenue_2021.html",
+    "bytes": 196637,
+    "sha256": "cb7072df58b13bba1d2ca48369e54c22bbab49f510cdb049df7c707f149129cc",
+    "retrieved_utc": "2026-10-23T11:07:43.522107+00:00"
+  },
+  "tsmc_revenue_2022": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2022",
+    "file": "raw/tsmc_revenue_2022.html",
+    "bytes": 196637,
+    "sha256": "2436a7f632fe64b33132051e4e6d613a4df0f5c585d64dd938c866afa2b25def",
+    "retrieved_utc": "2026-10-23T11:07:43.529277+00:00"
+  },
+  "tsmc_revenue_2023": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2023",
+    "file": "raw/tsmc_revenue_2023.html",
+    "bytes": 196642,
+    "sha256": "49c1afdb5dc054dc7beb140b91859bc95bc5873cf8df48183ac946976d7649e7",
+    "retrieved_utc": "2026-10-23T11:07:43.536002+00:00"
+  },
+  "tsmc_revenue_2024": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2024",
+    "file": "raw/tsmc_revenue_2024.html",
+    "bytes": 196631,
+    "sha256": "3acfbf3c33b0d88fccf7aa7f0d230f1579f4224ce24940a24866f0eb23b83e94",
+    "retrieved_utc": "2026-10-23T11:07:43.542133+00:00"
+  },
+  "tsmc_revenue_2025": {
+    "url": "https://investor.tsmc.com/english/monthly-revenue/2025",
+    "file": "raw/tsmc_revenue_2025.html",
+    "bytes": 196632,
+    "sha256": "15484f2ba6af42c3f3096b4fe24f100552d752b9cd8178b9a4a72286ce09f0de",
+    "retrieved_utc": "2026-10-23T11:07:43.549930+00:00"
+  }
+}

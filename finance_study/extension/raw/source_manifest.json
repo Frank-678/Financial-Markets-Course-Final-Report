@@ -1,0 +1,20 @@
+[
+  {
+    "file": "USMPD.xlsx",
+    "url": "https://www.frbsf.org/wp-content/uploads/USMPD.xlsx",
+    "bytes": 198422,
+    "sha256": "f02bfcbf80cf597548d4fccb5a80b30cb1f4373a7d50e26fd1def097d43df1aa"
+  },
+  {
+    "file": "monetary-policy-surprises.zip",
+    "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises.zip",
+    "bytes": 79186,
+    "sha256": "3e540482a62a9f0ff5803bef52c450b344d0555adc9b68f11d9b04c118515859"
+  },
+  {
+    "file": "4Q25_management.pdf",
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf",
+    "bytes": 4986716,
+    "sha256": "cbd5645aed3df57a59beb942110ec251a45c6407c401f8813cff4942e4503e35"
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "yahoo_AMD": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_AMD.download",
+    "bytes": 437711,
+    "sha256": "e95b74e67ee92038c15cf7a7948df5ac1cfc0f83c1681e5f6b3ff0593f1f3a98",
+    "retrieved_utc": "2026-10-24T07:35:30.080023+00:00"
+  },
+  "yahoo_INTC": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_INTC.download",
+    "bytes": 444203,
+    "sha256": "5d2b2300bec0fd0324ad23046fcb1e6fefba2e77c5187670cb2f97428ad2a6f9",
+    "retrieved_utc": "2026-10-24T07:35:30.087060+00:00"
+  },
+  "yahoo_1347.HK": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/1347.HK?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_1347.HK.download",
+    "bytes": 289726,
+    "sha256": "2b69fdc4f4828a587cbd87aa02d22cc98f4edfa9da149b1491bad6c175fd1b93",
+    "retrieved_utc": "2026-10-24T07:35:30.093292+00:00"
+  },
+  "yahoo_0981.HK": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/0981.HK?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_0981.HK.download",
+    "bytes": 399081,
+    "sha256": "4b21aec1e44b900ca7af14ba27c9681750229afdeeee692f91558f3c8f1e858a",
+    "retrieved_utc": "2026-10-24T07:35:30.102293+00:00"
+  },
+  "yahoo_688981.SS": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/688981.SS?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_688981.SS.download",
+    "bytes": 140623,
+    "sha256": "f80d723e13feee2ac4aa687aefb3632d542c4829de812170ae9dd2541dcc2419",
+    "retrieved_utc": "2026-10-24T07:35:30.112131+00:00"
+  },
+  "yahoo_002371.SZ": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/002371.SZ?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_002371.SZ.download",
+    "bytes": 426794,
+    "sha256": "1bd7b4584340a299c8817aa13c11beb8cf4ffe8e1ae02b2eca574051d817892b",
+    "retrieved_utc": "2026-10-24T07:35:30.377269+00:00"
+  },
+  "yahoo_688012.SS": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/688012.SS?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_688012.SS.download",
+    "bytes": 174131,
+    "sha256": "f7e92b11d6735a066d0f9e7b7c0aa31c1139b018f1aa3b989eab209dbd7bf892",
+    "retrieved_utc": "2026-10-24T07:35:30.384618+00:00"
+  },
+  "yahoo_000001.SS": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_000001.SS.download",
+    "bytes": 400143,
+    "sha256": "ca11fd4b0f9e77548eda168ca7170972c87158a18b93eba4fc88f22325b4fc9a",
+    "retrieved_utc": "2026-10-24T07:35:30.388652+00:00"
+  },
+  "yahoo_603986.SS": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/603986.SS?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_603986.SS.download",
+    "bytes": 242599,
+    "sha256": "09ea380225e0e349b3af89f24b9be1c69505e5a69c69c80690f844bb6bc1070d",
+    "retrieved_utc": "2026-10-24T07:35:30.418721+00:00"
+  },
+  "yahoo_005930.KS": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_005930.KS.download",
+    "bytes": 264417,
+    "sha256": "8e84c9d59fafe6f892d9015773da8c2a8df3c017f98520668a9f29de62762107",
+    "retrieved_utc": "2026-10-24T07:35:30.427859+00:00"
+  },
+  "yahoo_HSI": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_HSI.download",
+    "bytes": 381974,
+    "sha256": "fbc194e68a107f18924d680963162ebb61344af2c74ee65a71fac6970054857b",
+    "retrieved_utc": "2026-10-24T07:35:30.587791+00:00"
+  },
+  "yahoo_KS11": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1262304000&period2=1767225600&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "file": "raw/yahoo_KS11.download",
+    "bytes": 409855,
+    "sha256": "4e98f640f2dfdb498169c616f0a1d8b925a0cb8de7d2bf02085a1c05ef87fa5f",
+    "retrieved_utc": "2026-10-24T07:35:30.662239+00:00"
+  },
+  "fred_DFII10": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DFII10.download",
+    "bytes": 67059,
+    "sha256": "ba7cf559bb58ba56459a9b17a16ac2536a3bd54f657ffcc29874d7d89f5fefa6",
+    "retrieved_utc": "2026-10-24T07:35:30.674967+00:00"
+  },
+  "fred_VIXCLS": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_VIXCLS.download",
+    "bytes": 70296,
+    "sha256": "75f95b9f0206fefaf80c81d5b2e67645d4e0a13f3370e238cb025356e7abbb8a",
+    "retrieved_utc": "2026-10-24T07:35:30.709816+00:00"
+  },
+  "fred_BAMLH0A0HYM2": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_BAMLH0A0HYM2.download",
+    "bytes": 9282,
+    "sha256": "a151ee07d3eddb5437d4357d7941513ae16482ecfa9e316c7b9442e80c006c44",
+    "retrieved_utc": "2026-10-24T07:35:30.738166+00:00"
+  },
+  "fred_DEXKOUS": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DEXKOUS.download",
+    "bytes": 78108,
+    "sha256": "12025139b58b6b1d4badd3b7c40db935f452c37aa4f6ab277e1bf278ba9a1a66",
+    "retrieved_utc": "2026-10-24T07:35:30.766523+00:00"
+  },
+  "fred_DEXCHUS": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2010-01-01&coed=2025-12-31",
+    "file": "raw/fred_DEXCHUS.download",
+    "bytes": 74107,
+    "sha256": "d686937b08193b12e3fadfda0490a31de8700f81acbc942fd251085e4bcb776a",
+    "retrieved_utc": "2026-10-24T07:35:30.767244+00:00"
+  }
+}

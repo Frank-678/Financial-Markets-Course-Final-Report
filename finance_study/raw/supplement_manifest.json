@@ -1,0 +1,30 @@
+{
+  "mps": {
+    "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises-data.xlsx",
+    "file": "raw/mps.xlsx",
+    "bytes": 301655,
+    "sha256": "708606624de050cdaf6fd850a320b38d45099ab7c2398e01ba12dcece5743668",
+    "retrieved_utc": "2026-10-23T10:55:22.456003+00:00"
+  },
+  "twse_202512": {
+    "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20251201&stockNo=2330",
+    "file": "raw/twse_202512.json",
+    "bytes": 3261,
+    "sha256": "01244c3ca32256276475b58e873362ca80f9339679382ecc2d70c49f0c2104c1",
+    "retrieved_utc": "2026-10-23T10:55:28.221270+00:00"
+  },
+  "tsmc_calendar": {
+    "url": "https://investor.tsmc.com/english/financial-calendar",
+    "file": "raw/tsmc_calendar.html",
+    "bytes": 303304,
+    "sha256": "a7370600c265b9daae75dd2c99ba6fccc8f51dc320a1ca99f0e12d0fbab7d1f8",
+    "retrieved_utc": "2026-10-23T10:55:38.016124+00:00"
+  },
+  "tsmc_history": {
+    "url": "https://investor.tsmc.com/english/historical-information",
+    "file": "raw/tsmc_history.html",
+    "bytes": 186169,
+    "sha256": "8971920da06d05ebdbfa60b4b3fd054683a78536c998bdca159b461d737d74f7",
+    "retrieved_utc": "2026-10-23T10:55:43.221194+00:00"
+  }
+}

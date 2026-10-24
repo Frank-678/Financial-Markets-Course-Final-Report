@@ -1,0 +1,292 @@
+[
+  {
+    "key": "auction_rules",
+    "author": "TreasuryDirect",
+    "title": "FAQs about Additional Auction Related Subjects",
+    "url": "https://www.treasurydirect.gov/help-center/faqs/additional-auction-related-faqs/",
+    "bytes": 46431,
+    "downloaded": true
+  },
+  {
+    "key": "auction_faq",
+    "author": "TreasuryDirect",
+    "title": "FAQs about Auctions",
+    "url": "https://www.treasurydirect.gov/help-center/faqs/auction-faqs/",
+    "bytes": 39081,
+    "downloaded": true
+  },
+  {
+    "key": "auction_how",
+    "author": "TreasuryDirect",
+    "title": "How Auctions Work",
+    "url": "https://www.treasurydirect.gov/auctions/how-auctions-work/",
+    "bytes": 31458,
+    "downloaded": true
+  },
+  {
+    "key": "treasury_pricing",
+    "author": "TreasuryDirect",
+    "title": "Understanding Pricing and Interest Rates",
+    "url": "https://www.treasurydirect.gov/marketable-securities/understanding-pricing/",
+    "bytes": 31683,
+    "downloaded": true
+  },
+  {
+    "key": "uniform1998",
+    "author": "Malvey P F, Archibald C M",
+    "title": "Uniform-Price Auctions Update of the Treasury Experience",
+    "url": "https://home.treasury.gov/system/files/276/update-of-the-treasury-experience-october-1998.pdf",
+    "bytes": 347112,
+    "downloaded": true
+  },
+  {
+    "key": "uniform1995",
+    "author": "U.S. Treasury",
+    "title": "Uniform-Price Auctions Evaluation of the Treasury Experience",
+    "url": "https://home.treasury.gov/system/files/276/uniform-price-auctions-evaluation-october-1995.pdf",
+    "bytes": 413772,
+    "downloaded": true
+  },
+  {
+    "key": "auction_strategy",
+    "author": "Hortacsu A, Kastl J, Zhang A",
+    "title": "Bid Shading and Bidder Surplus in the U.S. Treasury Auction System",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20160675",
+    "bytes": 670494,
+    "downloaded": true,
+    "publication": "American Economic Review, 2018, 108(1):147–169",
+    "year": 2018
+  },
+  {
+    "key": "policy_implementation",
+    "author": "Federal Reserve Bank of New York",
+    "title": "Monetary Policy Implementation",
+    "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation",
+    "bytes": 125312,
+    "downloaded": true
+  },
+  {
+    "key": "iorb",
+    "author": "Board of Governors of the Federal Reserve System",
+    "title": "Interest on Reserve Balances Frequently Asked Questions",
+    "url": "https://www.federalreserve.gov/monetarypolicy/iorb-faqs.htm",
+    "bytes": 95894,
+    "downloaded": true
+  },
+  {
+    "key": "onrrp",
+    "author": "Board of Governors of the Federal Reserve System",
+    "title": "Overnight Reverse Repurchase Agreement Operations",
+    "url": "https://www.federalreserve.gov/monetarypolicy/overnight-reverse-repurchase-agreements.htm",
+    "bytes": 78569,
+    "downloaded": true
+  },
+  {
+    "key": "effr",
+    "author": "Federal Reserve Bank of New York",
+    "title": "Effective Federal Funds Rate",
+    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+    "bytes": 106727,
+    "downloaded": true
+  },
+  {
+    "key": "sofr",
+    "author": "Federal Reserve Bank of New York",
+    "title": "Secured Overnight Financing Rate",
+    "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+    "bytes": 107277,
+    "downloaded": true
+  },
+  {
+    "key": "fed_treasuries",
+    "author": "Federal Reserve Bank of New York",
+    "title": "Treasury Securities",
+    "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities",
+    "bytes": 111548,
+    "downloaded": true
+  },
+  {
+    "key": "fomc_calendar",
+    "author": "Board of Governors of the Federal Reserve System",
+    "title": "FOMC Calendars",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "bytes": 164813,
+    "downloaded": true
+  },
+  {
+    "key": "policy_surprises",
+    "author": "Federal Reserve Bank of San Francisco",
+    "title": "Monetary Policy Surprises",
+    "url": "https://www.frbsf.org/research-and-insights/data-and-indicators/monetary-policy-surprises/",
+    "bytes": 112711,
+    "downloaded": true
+  },
+  {
+    "key": "bauer_swanson",
+    "author": "Bauer M D, Swanson E T",
+    "title": "A Reassessment of Monetary Policy Surprises and High-Frequency Identification",
+    "url": "https://www.michaeldbauer.com/files/mps.pdf",
+    "bytes": 939778,
+    "downloaded": true
+  },
+  {
+    "key": "gss",
+    "author": "Gurkaynak R S, Sack B, Swanson E",
+    "title": "Do Actions Speak Louder Than Words The Response of Asset Prices to Monetary Policy Actions and Statements",
+    "url": "https://www.federalreserve.gov/pubs/feds/2004/200466/200466pap.pdf",
+    "bytes": 612120,
+    "downloaded": true
+  },
+  {
+    "key": "bernanke_kuttner",
+    "author": "Bernanke B S, Kuttner K N",
+    "title": "What Explains the Stock Market Reaction to Federal Reserve Policy",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr174.pdf",
+    "bytes": 322778,
+    "downloaded": true
+  },
+  {
+    "key": "auction_pressure",
+    "author": "Fleming M J, Liu W, Nguyen G",
+    "title": "Intraday Price Pressure and Order Flow Around U.S. Treasury Auctions",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1188.pdf",
+    "bytes": 3844475,
+    "downloaded": true
+  },
+  {
+    "key": "phillot",
+    "author": "Phillot M",
+    "title": "US Treasury Auctions A High-Frequency Identification of Supply Shocks",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20210243",
+    "bytes": 30377,
+    "downloaded": true
+  },
+  {
+    "key": "long_rates_equity",
+    "author": "Kiley M T",
+    "title": "The Response of Equity Prices to Movements in Long-Term Interest Rates Associated with Monetary Policy Statements",
+    "url": "https://www.federalreserve.gov/pubs/feds/2013/201315/index.html",
+    "bytes": 59305,
+    "downloaded": true
+  },
+  {
+    "key": "fedfutures",
+    "author": "CME Group",
+    "title": "30 Day Federal Funds Futures Overview",
+    "url": "https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.html",
+    "bytes": 262113,
+    "downloaded": true
+  },
+  {
+    "key": "fedfutures_rules",
+    "author": "CME Group",
+    "title": "CBOT Rulebook Chapter 22 30-Day Federal Funds Futures",
+    "url": "https://www.cmegroup.com/rulebook/CBOT/III/22.pdf",
+    "bytes": 124265,
+    "downloaded": true
+  },
+  {
+    "key": "treasury_futures",
+    "author": "CME Group",
+    "title": "Understanding Treasury Futures",
+    "url": "https://www.cmegroup.com/education/files/understanding-treasury-futures.pdf",
+    "bytes": 1539394,
+    "downloaded": true
+  },
+  {
+    "key": "treasury_hedge",
+    "author": "CME Group",
+    "title": "Treasuries Hedging and Risk Management",
+    "url": "https://www.cmegroup.com/education/courses/introduction-to-treasuries/treasuries-hedging-and-risk-management.hideSubnav.html.educationIframe.html?hideAddThisExt=y&hideFooter=y&hideRightRail=y",
+    "downloaded": false,
+    "error": "<HTTPError 404: 'Not Found'>",
+    "used": false
+  },
+  {
+    "key": "treasury_basis",
+    "author": "CME Group",
+    "title": "The Basics of Treasuries Basis",
+    "url": "https://www.cmegroup.com/education/courses/introduction-to-treasuries/the-basics-of-treasuries-basis",
+    "bytes": 13966,
+    "downloaded": true
+  },
+  {
+    "key": "tsmc_faq",
+    "author": "TSMC",
+    "title": "Frequently Asked Questions",
+    "url": "https://investor.tsmc.com/english/faq",
+    "bytes": 207319,
+    "downloaded": true
+  },
+  {
+    "key": "tsmc2024",
+    "author": "TSMC",
+    "title": "2024 Annual Report Form 20-F",
+    "url": "https://investor.tsmc.com/sites/ir/sec-filings/2024%2020-F.pdf",
+    "bytes": 831280,
+    "downloaded": true
+  },
+  {
+    "key": "tsmc2025",
+    "author": "TSMC",
+    "title": "2025 Annual Report",
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf",
+    "bytes": 8077530,
+    "downloaded": true
+  },
+  {
+    "key": "tsmc2023",
+    "author": "TSMC",
+    "title": "2023 Annual Report",
+    "url": "https://investor.tsmc.com/static/annualReports/2023/english/index.html",
+    "bytes": 183647,
+    "downloaded": true
+  },
+  {
+    "key": "adr_sec",
+    "author": "U.S. Securities and Exchange Commission",
+    "title": "Investor Bulletin American Depositary Receipts",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88",
+    "bytes": 48369,
+    "downloaded": true
+  },
+  {
+    "key": "newey_west",
+    "author": "Newey W K, West K D",
+    "title": "A Simple Positive Semi-Definite Heteroskedasticity and Autocorrelation Consistent Covariance Matrix",
+    "url": "https://www.nber.org/papers/t0055",
+    "bytes": 87931,
+    "downloaded": true
+  },
+  {
+    "key": "holm",
+    "author": "Holm S",
+    "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+    "url": "https://www.jstor.org/stable/4615733",
+    "bytes": 3038,
+    "downloaded": true
+  },
+  {
+    "key": "mackinlay",
+    "author": "MacKinlay A C",
+    "title": "Event Studies in Economics and Finance",
+    "url": "https://www.jstor.org/stable/2729691",
+    "bytes": 3038,
+    "downloaded": true
+  },
+  {
+    "key": "gao2026",
+    "author": "U.S. Government Accountability Office",
+    "title": "Federal Debt Management Treasury Is Meeting Borrowing Needs but the Deteriorating Fiscal Outlook Poses Risks",
+    "url": "https://files.gao.gov/reports/GAO-26-107529/index.html",
+    "downloaded": true
+  },
+  {
+    "key": "contingency2019",
+    "author": "U.S. Treasury",
+    "title": "Live Small-Value Contingency Auction Operation 9-Year 11-Month Note",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/BPD_SPL_20190620_4.pdf",
+    "downloaded": true,
+    "year": 2019
+  }
+]
