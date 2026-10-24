@@ -1,0 +1,27 @@
+                         family                        model            term   n      beta       low      high        p     BH_p
+            revenue_peer_sector           ret_acceleration10  acceleration10 142  0.213641  0.065739  0.361542 0.004951 0.007073
+            revenue_peer_sector          ret_ar_innovation10 ar_innovation10 118  0.230615  0.062050  0.399180 0.007763 0.010586
+            revenue_peer_sector        r_ASML_acceleration10  acceleration10 142  0.136334  0.035970  0.236699 0.008120 0.010591
+            revenue_peer_sector       r_ASML_ar_innovation10 ar_innovation10 118  0.144803  0.022831  0.266774 0.020398 0.025498
+            revenue_peer_sector        r_NVDA_acceleration10  acceleration10 142 -0.020645 -0.305063  0.263774 0.886086 0.886086
+            revenue_peer_sector       r_NVDA_ar_innovation10 ar_innovation10 118 -0.114602 -0.472827  0.243624 0.527514 0.608670
+            revenue_peer_sector         r_AMD_acceleration10  acceleration10 142 -0.085075 -0.341056  0.170907 0.512178 0.608670
+            revenue_peer_sector        r_AMD_ar_innovation10 ar_innovation10 118 -0.017686 -0.218998  0.183627 0.862147 0.886086
+            revenue_peer_sector        r_INTC_acceleration10  acceleration10 142 -0.040005 -0.175436  0.095426 0.560126 0.622362
+            revenue_peer_sector       r_INTC_ar_innovation10 ar_innovation10 118 -0.022632 -0.183934  0.138670 0.781553 0.837378
+             revenue_robustness                          all  acceleration10 142  0.213641  0.065739  0.361542 0.004951 0.005305
+             revenue_robustness                  exclude2020  acceleration10 130  0.234376  0.077792  0.390960 0.003653 0.004566
+             revenue_robustness                  exclude2025  acceleration10 130  0.190940  0.040192  0.341687 0.013463 0.013463
+             revenue_robustness        exclude_near_earnings  acceleration10 142  0.213641  0.065739  0.361542 0.004951 0.005305
+             revenue_robustness     exclude3_largest_updates  acceleration10 139  0.286692  0.139198  0.434185 0.000186 0.000253
+policy_projection_decomposition             total_projection          path10 133 -0.808397 -1.239150 -0.377644 0.000303 0.000707
+policy_projection_decomposition           market_conditioned          path10 133 -0.177809 -0.550154  0.194537 0.346518 0.363966
+policy_projection_decomposition    market_sector_conditioned          path10 133 -0.208941 -0.483342  0.065460 0.134365 0.209013
+policy_projection_decomposition market_sector_FX_conditioned          path10 133 -0.190388 -0.454674  0.073898 0.156463 0.219048
+  policy_component_associations                       market          path10 133 -0.607083 -0.991422 -0.222743 0.002194 0.013162
+  policy_component_associations                       sector          path10 133 -0.101713 -0.442111  0.238685 0.555446 0.832849
+  policy_component_associations                           FX          path10 133  0.022036 -0.055601  0.099673 0.575400 0.832849
+component  component_path_beta  TSM_conditional_beta  projected_path_contribution   n
+    r_SPY            -0.607083              0.900377                    -0.546603 133
+ industry            -0.101713              0.522272                    -0.053122 133
+   fx_ret             0.022036             -0.829733                    -0.018284 133

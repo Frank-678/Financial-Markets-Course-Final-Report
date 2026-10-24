@@ -1,0 +1,25 @@
+{
+  "purpose": "Exploratory approximate cross-market relationships; no manuscript authoring",
+  "sample_end": "2025-12-31",
+  "time_split": {
+    "training_end": "2021-12-31",
+    "holdout_start": "2022-01-01"
+  },
+  "families": [
+    "daily factor controls and sign changes",
+    "semiconductor growth interactions and smooth/fuzzy rate exposure",
+    "peer-company comparison",
+    "monthly lag correlations and conditional regressions",
+    "auction indicators across 2/5/10/30-year maturities and 0/1/3/5-day horizons",
+    "FOMC futures surprise to Treasury yields, stock prices and exchange rates",
+    "US close to next Taiwan opening with nonoverlapping sessions",
+    "repo funding spreads, real yields, risk appetite and balance-sheet conditions"
+  ],
+  "auction_scan_reporting": "retain all specifications, BH and Holm adjusted p-values, chronological holdout errors",
+  "interpretation": "same-day conditional fits, forecasts and policy-window co-movements are labelled separately; no required positive or large effect",
+  "status": "Completed exploration with revised semiconductor focus",
+  "completed_model_specifications": 274,
+  "user_scope_update": "Semiconductors and mainland/overseas enterprises are central; Treasury auctions are secondary.",
+  "auction_execution": "Eight secondary comparisons (four tenors and two outcomes). The earlier broad auction scan was deprioritized, not executed.",
+  "holdout_status": "Chronological 2022--2025 diagnostic holdout, examined during exploration; not a fresh confirmatory validation sample."
+}

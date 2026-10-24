@@ -1,0 +1,60 @@
+FEATURES 4024
+DAILY 22
+MONTHLY 58
+POLICY 75
+ASIAN 131
+           family                   model    n       r2  test_oos_r2
+daily_conditional               rate_only 2925 0.012674    -0.044264
+daily_conditional                   macro 2925 0.072484     0.023404
+daily_conditional                  market 2925 0.374317     0.378202
+daily_conditional           market_sector 2925 0.579856     0.619620
+daily_conditional     market_sector_macro 2925 0.591897     0.628975
+daily_conditional      growth_interaction 2925 0.592008     0.628449
+daily_conditional             growth_rich 2925 0.594044     0.629805
+daily_conditional              fuzzy_rate 2925 0.592022     0.625450
+daily_conditional            peer_control 2925 0.532369     0.574051
+    policy_events    surprise_to_UST2Y_bp  135 0.875453     0.929096
+    policy_events   surprise_to_UST10Y_bp  135 0.392707     0.386739
+    policy_events       surprise_to_SP500  135 0.067756    -0.230971
+    policy_events       surprise_to_SPFUT  135 0.139027     0.253886
+    policy_events         surprise_to_DXY  135 0.510725     0.722827
+    policy_events      surprise_to_EURUSD  135 0.486047     0.608142
+    policy_events      surprise_to_USDJPY  135 0.469306     0.704608
+    policy_events         surprise_to_ret  133 0.062447     0.113941
+    policy_events      surprise_to_r_SOXX  133 0.042796     0.050165
+    policy_events      surprise_to_r_NVDA  133 0.023094     0.024671
+    policy_events      surprise_to_r_ASML  133 0.032804     0.074042
+    policy_events surprise_to_tw_next_gap  133 0.070757     0.111545
+   asian_forecast             TSMC_sector 2776 0.440176     0.506188
+   asian_forecast                TSMC_ADR 2776 0.497559     0.563935
+   asian_forecast       TSMC_ADR_controls 2776 0.583694     0.650209
+   asian_forecast         TSMC_ADR_growth 2776 0.583744     0.641978
+   asian_forecast              TSMC_peers 2776 0.404110     0.458680
+   asian_forecast           SMIC_H_sector 2812 0.153608     0.151678
+   asian_forecast           SMIC_H_growth 2812 0.154209     0.154027
+   asian_forecast            SMIC_H_rates 2812 0.154884     0.127501
+   asian_forecast            SMIC_H_peers 2812 0.149927     0.158437
+   asian_forecast         Hua_Hong_sector 2618 0.210813     0.240091
+   asian_forecast         Hua_Hong_growth 2618 0.211079     0.236601
+   asian_forecast          Hua_Hong_rates 2618 0.212106     0.236062
+   asian_forecast          Hua_Hong_peers 2618 0.207173     0.239283
+   asian_forecast           SMIC_A_sector 1224 0.082964     0.044273
+   asian_forecast           SMIC_A_growth 1224 0.084164    -0.172213
+   asian_forecast            SMIC_A_rates 1224 0.084369    -0.826729
+   asian_forecast            SMIC_A_peers 1224 0.081928     0.050977
+   asian_forecast             AMEC_sector 1447 0.117606     0.039110
+   asian_forecast             AMEC_growth 1447 0.118297     0.028589
+   asian_forecast              AMEC_rates 1447 0.120746    -0.030608
+   asian_forecast              AMEC_peers 1447 0.117442     0.041468
+   asian_forecast            NAURA_sector 2707 0.111459     0.067201
+   asian_forecast            NAURA_growth 2707 0.112143     0.071523
+   asian_forecast             NAURA_rates 2707 0.113905     0.063833
+   asian_forecast             NAURA_peers 2707 0.113593     0.063521
+   asian_forecast       GigaDevice_sector 2103 0.117723     0.188650
+   asian_forecast       GigaDevice_growth 2103 0.118592     0.189220
+   asian_forecast        GigaDevice_rates 2103 0.118654     0.161624
+   asian_forecast        GigaDevice_peers 2103 0.113324     0.170034
+   asian_forecast          Samsung_sector 2709 0.343278     0.380439
+   asian_forecast          Samsung_growth 2709 0.343977     0.370073
+   asian_forecast           Samsung_rates 2709 0.345083     0.373481
+   asian_forecast           Samsung_peers 2709 0.321394     0.343906

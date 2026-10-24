@@ -1,0 +1,45 @@
+{
+  "model_specifications": 274,
+  "full_sample_nonconstant_coefficients": 827,
+  "issuer_count": 11,
+  "securities": 13,
+  "raw_company_daily_rows": 43679,
+  "checks": [
+    {
+      "case": "daily",
+      "n": 2925,
+      "max_beta_difference_QR": 6.661338147750939e-16,
+      "focal_term": "fx_ret",
+      "beta": -0.7162337185344152,
+      "HAC_p": 4.34328670612628e-12,
+      "HC3_p": 1.1383982665940528e-14
+    },
+    {
+      "case": "revenue",
+      "n": 142,
+      "max_beta_difference_QR": 6.661338147750939e-16,
+      "focal_term": "acceleration10",
+      "beta": 0.21364082333937484,
+      "HAC_p": 0.004951115143838586,
+      "HC3_p": 0.005980777697266228
+    },
+    {
+      "case": "policy_path",
+      "n": 133,
+      "max_beta_difference_QR": 6.661338147750939e-16,
+      "focal_term": "path10",
+      "beta": -0.8083967413040661,
+      "HAC_p": 0.000302913362316017,
+      "HC3_p": 0.0006759669922271833
+    },
+    {
+      "case": "same_issuer",
+      "n": 1146,
+      "max_beta_difference_QR": 1.3877787807814457e-16,
+      "focal_term": "CNY_FX_A",
+      "beta": -0.11845913018410978,
+      "HAC_p": 0.2717784400424036,
+      "HC3_p": 0.30442764467490696
+    }
+  ]
+}

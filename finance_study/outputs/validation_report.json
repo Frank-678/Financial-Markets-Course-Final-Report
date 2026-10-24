@@ -1,0 +1,41 @@
+{
+  "raw_auction_rows": 5433,
+  "regular_nominal_auctions": 1220,
+  "main_10y_events": 192,
+  "main_complete_regression_n": 177,
+  "duplicate_auction_date_cusip_keys": 0,
+  "small_value_tests_excluded": 2,
+  "btc_max_abs_rounding_error": 0.004999398462760318,
+  "competitive_award_sum_max_error_usd": 0.0,
+  "competitive_share_sum_max_error_pct": 1.4210854715202004e-14,
+  "twse_crosscheck_trading_days": 22,
+  "twse_max_close_error_ntd": 0.0,
+  "independent_qr_max_abs_coefficient_difference": 6.661338147750939e-15,
+  "design_rank": 8,
+  "design_columns": 8,
+  "HAC_covariance_smallest_eigenvalue": 0.00013772571689027872,
+  "primary_hypotheses_count": 8,
+  "primary_Holm_pvalues_below_005": 0,
+  "revenue_months": 156,
+  "revenue_annual_max_abs_rounding_difference_million_ntd": 2.0,
+  "cross_time_reference_age_max_days": 11,
+  "policy_surprise_file_last_event": "2023-12-13",
+  "documents": [
+    {
+      "filename": "金融市场学_扩展研究稿.docx",
+      "body_chinese_characters": 10004,
+      "equations": 33,
+      "figures": 26,
+      "tables": 10,
+      "references": 42
+    },
+    {
+      "filename": "金融市场学_课程研究稿.docx",
+      "body_chinese_characters": 4441,
+      "equations": 13,
+      "figures": 6,
+      "tables": 2,
+      "references": 29
+    }
+  ]
+}

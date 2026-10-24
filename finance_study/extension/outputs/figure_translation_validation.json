@@ -1,0 +1,19 @@
+{
+  "translated_figures": 6,
+  "formats": [
+    "PNG",
+    "SVG"
+  ],
+  "original_english_figures_preserved": true,
+  "source_numeric_files_unchanged": true,
+  "source_sha256": {
+    "outputs/combined_coefficients.csv": "f23d4f6e1c4d9658fe1a6f0ac48333d8319c3934e06b6dc48c76fac3e3ee8c46",
+    "outputs/combined_models.csv": "e4f76aaece97a2809ce48d2d26b461471abccdabcad4f89fee94065956d95966",
+    "outputs/incremental_sector_contribution.csv": "19fc12af21adc24a834df45d5c509531ff6fda4bf0527bc7b7eb93827b8c2051",
+    "outputs/chart_revenue_FWL.csv": "36d7f9524b3bfbcd04b6065fdae3b544eed7fe7bdfcaae9ee968e8d9cab5d4a6",
+    "outputs/chart_policy_FWL.csv": "bd017341fd82ee33e33778fd006d6034b3097aea75b845c195eb635d7cfdf143"
+  },
+  "font_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+  "font_sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+  "svg_embeds_glyph_outlines": true
+}

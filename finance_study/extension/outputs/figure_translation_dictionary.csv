@@ -1,0 +1,72 @@
+figure,english,chinese
+01_balanced_transmission,SMIC A,中芯国际A股
+01_balanced_transmission,AMEC,中微公司
+01_balanced_transmission,NAURA,北方华创
+01_balanced_transmission,SMIC HK,中芯国际港股
+01_balanced_transmission,GigaDevice,兆易创新
+01_balanced_transmission,Samsung,三星电子
+01_balanced_transmission,Hua Hong,华虹半导体
+01_balanced_transmission,TSMC,台积电
+01_balanced_transmission,Next Asian opening gap (pp) per 1 pp US sector excess return,"美国半导体相对收益每提高1个百分点
+对应的亚洲次日开盘缺口（百分点）"
+01_balanced_transmission,Common dates: semiconductor transmission coefficients,共同日期样本：半导体跨市场传导系数
+01_balanced_transmission,"2020-08-13 to 2025-12-30; 1,019 dates per security; 95% HAC intervals.
+Controls: S&P 500 return and prior local stock return. Estimates are associations.","2020-08-13至2025-12-30；每只股票1,019个日期；横线为95% HAC置信区间。
+控制标普500收益与本地个股前期收益；系数表示条件关联。"
+02_holdout_comparison,NAURA,北方华创
+02_holdout_comparison,SMIC HK,中芯国际港股
+02_holdout_comparison,Hua Hong,华虹半导体
+02_holdout_comparison,SMIC A,中芯国际A股
+02_holdout_comparison,AMEC,中微公司
+02_holdout_comparison,GigaDevice,兆易创新
+02_holdout_comparison,Samsung,三星电子
+02_holdout_comparison,TSMC,台积电
+02_holdout_comparison,Holdout R-squared x 100; training-mean benchmark,时间留出期R² ×100（以训练期均值预测为基准）
+02_holdout_comparison,2022-2025 holdout: incremental sector information,2022—2025年留出检验：半导体行业信息的增量
+02_holdout_comparison,Market + previous return,大盘与个股前期收益
+02_holdout_comparison,Plus semiconductor sector,加入半导体行业收益
+02_holdout_comparison,"Same 743 target sessions for all eight securities; trained on 276 earlier sessions.
+Negative values indicate larger errors than the historical-mean forecast.","八只股票使用相同的743个目标开盘日；训练期为此前276个共同日期。
+负值表示误差大于训练期均值预测；R²不表示涨跌方向准确率。"
+03_revenue_updates,AMD,超威（AMD）
+03_revenue_updates,Intel,英特尔
+03_revenue_updates,Nvidia,英伟达
+03_revenue_updates,ASML,阿斯麦（ASML）
+03_revenue_updates,TSMC,台积电
+03_revenue_updates,Announcement-day return (pp) per +10 pp update in TSMC revenue YoY growth,"台积电营收同比增速较上月提高10个百分点
+对应的公告日收益变动（百分点）"
+03_revenue_updates,"Revenue updates, conditional on market and sector returns",营收更新与公告日收益：控制大盘和行业共同波动
+03_revenue_updates,"142 announcements, 2014-2025; 95% HAC intervals.
+Update = current reported YoY growth minus preceding month; not analyst-consensus surprise.","2014—2025年142次公告；横线为95% HAC置信区间。
+更新量为本月报告同比增速减去上月同比增速，并非分析师一致预期差。"
+04_policy_path,ASML,阿斯麦（ASML）
+04_policy_path,TSMC,台积电
+04_policy_path,SOXX,半导体ETF（SOXX）
+04_policy_path,Nvidia,英伟达
+04_policy_path,Full-day stock return (pp) per +10 bp quarterly futures rate revision,"季度期货隐含利率上修10基点
+对应的股票全日收益变动（百分点）"
+04_policy_path,"Policy-event path revisions, controlling for current target surprise",政策事件中的利率路径修正：控制当次目标利率意外
+04_policy_path,"133 US trading-day events, 2010-2025; 95% HAC intervals.
+Futures changes use FOMC communication windows; stocks use the full trading day.
+Eurodollar/SOFR instrument transition occurs in 2022 in USMPD.","2010—2025年133个美国交易日事件；横线为95% HAC置信区间。
+期货为美联储沟通窗口变化，股票为全日收益；两者时间窗口不同。
+USMPD自2022年由欧洲美元期货切换至SOFR期货。"
+05_information_residuals,"Revenue-growth update, in 10 pp units",营收同比增速更新残差（10个百分点）
+05_information_residuals,Return residual (pp),收益残差（百分点）
+05_information_residuals,Revenue announcement residuals (n=142),营收公告残差（n=142）
+05_information_residuals,"Futures implied rate revision, in 10 bp units",期货隐含利率修正残差（10基点）
+05_information_residuals,Return residual (pp),收益残差（百分点）
+05_information_residuals,Policy event residuals (n=133),政策事件残差（n=133）
+05_information_residuals,"Frisch-Waugh-Lovell residual plots. Left: remove S&P 500 and SOXX excess returns.
+Right: remove current target surprise. Lines show fitted slopes; these are conditional associations.","FWL残差图：左图剔除标普500与半导体相对收益，右图剔除当次目标利率意外。
+直线为相应回归斜率，呈现条件关联。"
+06_daily_controls,Treasury yield only,仅国债收益率
+06_daily_controls,S&P 500 only,仅标普500收益
+06_daily_controls,Market + sector,大盘＋行业
+06_daily_controls,Market + sector + yield + FX,大盘＋行业＋利率＋汇率
+06_daily_controls,Plus growth and interaction,再加入营收增长及交互项
+06_daily_controls,Same-sample conditional R-squared x 100,共同样本的同期条件拟合R² ×100
+06_daily_controls,TSMC daily return: explanatory contributions,台积电日收益：不同控制变量组合的解释度
+06_daily_controls,"2,925 common daily observations, 2014-2025.
+Contemporaneous conditional fits are not forecasts or causal variance shares.","2014—2025年2,925个共同日观测。
+图中为同期条件拟合，不表示预测能力或各因素的因果贡献份额。"
