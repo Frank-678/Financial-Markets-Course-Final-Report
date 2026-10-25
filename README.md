@@ -36,3 +36,7 @@
 | `finance_study/extension/data/SMIC_paired_panel.csv` | 同公司两地股票的历史比较 |
 
 所用输入固定于 `701b09a27a997baec49c3939ae63b97dffac8462`。文件版本、字节数及校验值见[报告来源清单](docs/current_report_sources.json)。此轮整理新增来源映射，历史输入保持原样。更新时间：2026-10-25。
+
+## 详尽研究版的数据口径
+
+[课程版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)与[详尽研究版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告_详尽研究版.md)共用现有冻结输入，历史样本仍截至2025年。详尽版18张证据表来自ANALYSIS既有结果，未新增市场下载或改写原始价格。
