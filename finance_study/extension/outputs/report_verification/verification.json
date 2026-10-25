@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "report": "营收更新、利率预期与半导体股票跨市场定价",
+  "sample_end": "2025-12-31",
+  "training_end": "2021-12-31",
+  "data_source_commit": "701b09a27a997baec49c3939ae63b97dffac8462",
+  "recorded_analysis_commit": "832bb9421c271af9560543d062d84faf6b3a9d6d",
+  "tolerance": 1e-09,
+  "max_QR_coefficient_difference": 4.718447854656915e-15,
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "sources": [
+    {
+      "role": "frozen_input",
+      "file": "revenue_event_panel.csv",
+      "bytes": 61223,
+      "sha256": "e7d54f80176acfa22fb0e4bc3ed1fe4c6545d1cb526eec01ab910c082d35e1cf"
+    },
+    {
+      "role": "frozen_input",
+      "file": "policy_robust_panel.csv",
+      "bytes": 121209,
+      "sha256": "2bd5e9085f757fe3ab4d680524bc3c487f64c243ffb2967d09a32aa479e128fb"
+    },
+    {
+      "role": "frozen_input",
+      "file": "TSMC_intraday_panel.csv",
+      "bytes": 420193,
+      "sha256": "f9f69e29da79d87bc10add73c0d3a93fa598d71090607bb2b2f3efca15efa3f6"
+    },
+    {
+      "role": "recorded_result",
+      "file": "information_coefficients.csv",
+      "bytes": 33406,
+      "sha256": "884e0042dac7b5aa872c3109f025579a024934e163b25e1222229c93ae2f9c17"
+    },
+    {
+      "role": "recorded_result",
+      "file": "comparison_coefficients.csv",
+      "bytes": 41158,
+      "sha256": "1d740fb97a06997d02e5525ef28ff8fa05fa58a7f0f5c7d3c0b32daa18cc4cc5"
+    },
+    {
+      "role": "recorded_result",
+      "file": "comparison_models.csv",
+      "bytes": 4984,
+      "sha256": "dd941c5895e4a025ed7d0a14bec3e83724bf78203c5996061e46741c86ac6471"
+    },
+    {
+      "role": "recorded_result",
+      "file": "incremental_sector_contribution.csv",
+      "bytes": 5588,
+      "sha256": "19fc12af21adc24a834df45d5c509531ff6fda4bf0527bc7b7eb93827b8c2051"
+    },
+    {
+      "role": "recorded_result",
+      "file": "policy_projection_identity.csv",
+      "bytes": 295,
+      "sha256": "3d6d03b5b10842a617639b6f0e7d0335b5d378caaddcef379022bf12c380a513"
+    }
+  ],
+  "checks": [
+    {
+      "case": "revenue_table_1",
+      "status": "passed",
+      "models": 5,
+      "n_each": 142
+    },
+    {
+      "case": "AR1_reference_updates",
+      "status": "passed",
+      "models": 2,
+      "n_each": 118
+    },
+    {
+      "case": "revenue_sensitivity",
+      "status": "passed",
+      "models": 3
+    },
+    {
+      "case": "policy_models_and_projection_identity",
+      "status": "passed",
+      "n": 133,
+      "unconditioned_path_beta": -0.8083967413040661,
+      "conditioned_path_beta": -0.19038760036284702,
+      "identity_error": 5.551115123125783e-16
+    },
+    {
+      "case": "price_only_intraday_holdout",
+      "status": "passed",
+      "train_n": 1865,
+      "test_n": 901,
+      "oos_r2": 0.6503611154912763,
+      "rmse": 0.9901124631000213
+    },
+    {
+      "case": "balanced_table_2_crosscheck",
+      "status": "passed",
+      "stocks": 8,
+      "n_each": 1019,
+      "train_n_each": 276,
+      "test_n_each": 743,
+      "mode": "Archived table/model consistency and RMSE algebra; no raw-panel re-estimation"
+    },
+    {
+      "case": "same_issuer_comparison",
+      "status": "passed",
+      "n": 1146,
+      "test_n": 849,
+      "oos_r2": -0.061471904051616,
+      "mode": "Archived historical comparison, including reference FX"
+    }
+  ],
+  "scope": "Core event models and the price-only intraday holdout are re-estimated; common-date and paired tables are cross-checked against archived results."
+}

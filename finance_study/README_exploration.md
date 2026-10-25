@@ -1,5 +1,7 @@
 # 半导体跨市场关系：探索数据与复算
 
+当前成果：[Markdown报告](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)。分析与数字复核见[报告分析过程](../docs/report_analysis_process.md)；快速复核执行 `python extension/verify_report.py`。
+
 数据包用途：比较候选研究问题、检查近似数学关系、选择后续研究主线。包内不含论文正文。
 
 ## 已完成的范围
