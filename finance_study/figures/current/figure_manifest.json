@@ -1,0 +1,132 @@
+{
+  "report": "finance_study/outputs/金融市场学_半导体跨市场定价报告.md",
+  "source_analysis_commit": "6e2759300650f148d39a296de92601a77da3e073",
+  "figures": [
+    {
+      "number": 1,
+      "title": "台积电日收益模型的同期条件拟合",
+      "caption": "2014—2025年2925个共同日观测；图中比较同一样本下的同期条件拟合R²，不表示预测成绩或因果贡献份额。数据来源：公开历史行情与FRED；绘图结果对应ANALYSIS分支的combined_models.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/06_daily_controls.png",
+          "path": "finance_study/figures/current/fig_01_daily_controls.png",
+          "bytes": 104138,
+          "sha256": "668666091707b69a4553dcd4fc18a04eb626b98b74d585f7ed559d8483989b09",
+          "git_blob_sha": "75a091ecf5f152232c2bf38a7ecd63db12864975"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/06_daily_controls.svg",
+          "path": "finance_study/figures/current/fig_01_daily_controls.svg",
+          "bytes": 90894,
+          "sha256": "6de6d09cc2eaec3681fc2b0fdd1f2b7d8e25181e433787300a234500de74413b",
+          "git_blob_sha": "48c8cd38e64465b3a34a79e762941d45becd66d3"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "营收更新与公告日收益的条件关联",
+      "caption": "2014—2025年142次公告；横线为95% HAC置信区间。更新1单位表示同比增速较上月提高10个百分点。数据来源：台积电月度营收、财务日历与公开行情；对应information_coefficients.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/03_revenue_updates.png",
+          "path": "finance_study/figures/current/fig_02_revenue_updates.png",
+          "bytes": 102513,
+          "sha256": "29f3eb4f9c295e23307b3abc1adf7f91b05c45e8188fe0bc97a5e4a9f163ea5f",
+          "git_blob_sha": "fa00c9d4c10bfb0c32016f80972e15e03e661c52"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/03_revenue_updates.svg",
+          "path": "finance_study/figures/current/fig_02_revenue_updates.svg",
+          "bytes": 97260,
+          "sha256": "5ed1b0937f103222d330f7268f4f1c5e522c066cf7963ba38ac0add1e4d94541",
+          "git_blob_sha": "ad56398ab70e34c7472992ec4441257f4b499fc1"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "政策沟通窗口的利率期货修正与股票全日收益",
+      "caption": "2010—2025年133个有效美国交易日；横线为95% HAC置信区间。控制当次目标意外，季度合约利率修正单位为10个基点；期货取政策沟通窗口，股票取全日收益。数据来源：USMPD与公开行情；对应robustness_coefficients.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/04_policy_path.png",
+          "path": "finance_study/figures/current/fig_03_policy_path.png",
+          "bytes": 122611,
+          "sha256": "1030e333fa46e4fba55d4e4890527a3cdbe0948daaba9308006821552e99eb22",
+          "git_blob_sha": "ffae981ec4f1934380a4d2f74ba02225de659db8"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/04_policy_path.svg",
+          "path": "finance_study/figures/current/fig_03_policy_path.svg",
+          "bytes": 115605,
+          "sha256": "98975719a1460c78c3a3892b254460c8939dc9a73fd2f7e11891d0a207bef008",
+          "git_blob_sha": "50fe88f47f3ed7881795fc4465914b2e569480b7"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "营收公告与政策事件的残差关系",
+      "caption": "左图142次营收公告，剔除大盘与行业相对收益；右图133次政策事件，仅剔除当次目标利率意外。横纵轴均为相应变量残差，直线对应条件回归斜率。绘图数据：ANALYSIS分支的chart_revenue_FWL.csv与chart_policy_FWL.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/05_information_residuals.png",
+          "path": "finance_study/figures/current/fig_04_information_residuals.png",
+          "bytes": 158669,
+          "sha256": "8fd2f9f0966e3adb9c1a0f530e67efaf29f51d58e941a29dd14f3b9a08b4e535",
+          "git_blob_sha": "f475374c3be8ccd985c6664019034050bf1b2e99"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/05_information_residuals.svg",
+          "path": "finance_study/figures/current/fig_04_information_residuals.svg",
+          "bytes": 131761,
+          "sha256": "85074e226a28ec8ce1cdd05d205e2a30f63534471ea3a5e698e0fe76712fd250",
+          "git_blob_sha": "215de2daa58a4206bf9cc7066693328d8a07e455"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "共同日期样本的半导体跨市场联系",
+      "caption": "2020年8月13日至2025年12月30日，各股票1019个共同日期；横线为95% HAC置信区间。控制美国大盘与本地个股前期收益。数据来源：公开历史行情；对应comparison_coefficients.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/01_balanced_transmission.png",
+          "path": "finance_study/figures/current/fig_05_balanced_transmission.png",
+          "bytes": 116315,
+          "sha256": "489fb9b7e51332d45b9ad8bcd414f44b6d74b4fdfef61a38a651ca182d815876",
+          "git_blob_sha": "2abe5695bfdb15c31442fd17482b54babd7cc7f2"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/01_balanced_transmission.svg",
+          "path": "finance_study/figures/current/fig_05_balanced_transmission.svg",
+          "bytes": 108700,
+          "sha256": "6009a76999cb59922d12a939ab539ef55fe3c2d93e8cbd5f186b364a07f9406d",
+          "git_blob_sha": "43f094813700a872031abd1ec82d5838541cd5d7"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "2022—2025年留出期的行业信息增量",
+      "caption": "八只股票均以276个共同日期训练，在2022—2025年的743个共同开盘日评价。图中数值为留出R²乘以100，以训练期均值预测为基准。数据来源：公开历史行情；对应incremental_sector_contribution.csv。",
+      "files": [
+        {
+          "source": "finance_study/extension/figures/zh-CN/02_holdout_comparison.png",
+          "path": "finance_study/figures/current/fig_06_holdout_comparison.png",
+          "bytes": 118599,
+          "sha256": "39ae6f44e31d82f9c4742e6c420d130aa1d96bdb3d055a43ff2e13d587c97a29",
+          "git_blob_sha": "76de50cf09e976f6084e85507ac48d1a815757c2"
+        },
+        {
+          "source": "finance_study/extension/figures/zh-CN/02_holdout_comparison.svg",
+          "path": "finance_study/figures/current/fig_06_holdout_comparison.svg",
+          "bytes": 105750,
+          "sha256": "552918704416031cdc5c3934dd73a333414cf223bd29f0765de9314fd039a225",
+          "git_blob_sha": "d869ce1042745e26032a240a03ebfc906f5d834e"
+        }
+      ]
+    }
+  ]
+}
