@@ -48,3 +48,9 @@ python extension/run_analysis.py
 更新时间：2026-10-25。
 
 当前[Markdown正文](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)已嵌入6幅中文PNG，并提供SVG；正文图号与研究图号的对应关系见[图像目录](docs/figure_index.md)。
+
+## 详尽研究版的证据表
+
+[详尽研究版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告_详尽研究版.md) · [分析过程](docs/report_analysis_process.md) · [18张表及校验](finance_study/extension/outputs/extended_report_evidence/)
+
+从finance_study运行 `python extension/build_extended_tables.py` 可从冻结结果重建证据表。该步骤不重估模型，不刷新数据；完整重估仍按上文管线执行。

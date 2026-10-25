@@ -1,0 +1,229 @@
+{
+  "status": "passed",
+  "metrics": {
+    "characters": 40806,
+    "cjk": 20457,
+    "body_cjk": 20147,
+    "body_cjk_plus_latin_number_tokens": 22530,
+    "tables": 19,
+    "evidence_tables": 18,
+    "equations": 42,
+    "figures": 6,
+    "references": 18,
+    "retained_models": 274,
+    "retained_tests": 827
+  },
+  "table_sources": {
+    "TABLE_UNIVERSE": {
+      "rows": 13,
+      "source": "company_data_inventory.csv",
+      "columns": [
+        "公司/证券",
+        "代码",
+        "原始记录数",
+        "首日",
+        "末日"
+      ]
+    },
+    "TABLE_SAMPLE": {
+      "rows": 7,
+      "source": "combined_models.csv;comparison_models.csv",
+      "columns": [
+        "分析",
+        "观察单位",
+        "样本量",
+        "范围",
+        "信息口径"
+      ]
+    },
+    "TABLE_VARIABLES": {
+      "rows": 16,
+      "source": "Frozen variable definitions and formulas",
+      "columns": [
+        "变量",
+        "定义",
+        "单位",
+        "金融含义"
+      ]
+    },
+    "TABLE_DAILY_MODELS": {
+      "rows": 8,
+      "source": "combined_models.csv:daily_conditional",
+      "columns": [
+        "模型",
+        "共同样本量",
+        "同期R²"
+      ]
+    },
+    "TABLE_PARTIAL": {
+      "rows": 4,
+      "source": "partial_contributions.csv",
+      "columns": [
+        "删除变量",
+        "完整R²",
+        "删减R²",
+        "增量R²",
+        "部分R²",
+        "标准化系数"
+      ]
+    },
+    "TABLE_REVENUE": {
+      "rows": 5,
+      "source": "combined_coefficients.csv:revenue_peer_sector",
+      "columns": [
+        "企业",
+        "n",
+        "系数",
+        "区间下限",
+        "区间上限",
+        "原始p",
+        "家族BH p"
+      ]
+    },
+    "TABLE_REVENUE_AR": {
+      "rows": 4,
+      "source": "combined_coefficients.csv:revenue_peer_sector",
+      "columns": [
+        "企业",
+        "更新定义",
+        "n",
+        "系数",
+        "区间下限",
+        "区间上限"
+      ]
+    },
+    "TABLE_REVENUE_SENSITIVITY": {
+      "rows": 4,
+      "source": "combined_coefficients.csv:revenue_robustness",
+      "columns": [
+        "设定",
+        "n",
+        "系数",
+        "区间下限",
+        "区间上限",
+        "原始p"
+      ]
+    },
+    "TABLE_POLICY_PATH": {
+      "rows": 7,
+      "source": "combined_coefficients.csv:policy_path",
+      "columns": [
+        "结果",
+        "n",
+        "路径系数",
+        "区间下限",
+        "区间上限",
+        "原始p",
+        "家族BH p"
+      ]
+    },
+    "TABLE_POLICY_PROJECTION": {
+      "rows": 4,
+      "source": "combined_coefficients.csv:policy_projection_decomposition",
+      "columns": [
+        "控制集合",
+        "n",
+        "路径系数",
+        "区间下限",
+        "区间上限",
+        "原始p"
+      ]
+    },
+    "TABLE_POLICY_COMPONENTS": {
+      "rows": 3,
+      "source": "policy_projection_identity.csv",
+      "columns": [
+        "共同变量",
+        "变量对路径的系数",
+        "台积电条件系数",
+        "投影部分"
+      ]
+    },
+    "TABLE_BALANCED_COEFFICIENTS": {
+      "rows": 8,
+      "source": "incremental_sector_contribution.csv:balanced",
+      "columns": [
+        "股票",
+        "共同样本量",
+        "行业系数",
+        "区间下限",
+        "区间上限"
+      ]
+    },
+    "TABLE_BALANCED_HOLDOUT": {
+      "rows": 8,
+      "source": "incremental_sector_contribution.csv:balanced",
+      "columns": [
+        "股票",
+        "基础R²",
+        "加入行业R²",
+        "RMSE下降%",
+        "平方损失减少",
+        "损失差BH p"
+      ]
+    },
+    "TABLE_INTRADAY": {
+      "rows": 4,
+      "source": "comparison_models.csv:TSMC_intraday",
+      "columns": [
+        "模型",
+        "总n",
+        "训练n",
+        "留出n",
+        "留出R²",
+        "留出RMSE"
+      ]
+    },
+    "TABLE_PAIRED": {
+      "rows": 3,
+      "source": "comparison_models.csv:paired_issuer",
+      "columns": [
+        "历史比较设定",
+        "总n",
+        "训练n",
+        "留出n",
+        "全样本R²",
+        "时间留出R²"
+      ]
+    },
+    "TABLE_MULTIPLICITY": {
+      "rows": 3,
+      "source": "combined_coefficients.csv:827 exploratory tests",
+      "columns": [
+        "检验",
+        "原始p",
+        "家族BH p",
+        "全探索BH p",
+        "全探索Holm p"
+      ]
+    },
+    "TABLE_EXCLUSIONS": {
+      "rows": 6,
+      "source": "data_quality_exclusions.csv",
+      "columns": [
+        "代码",
+        "日期"
+      ]
+    },
+    "TABLE_MODEL_FAMILIES": {
+      "rows": 31,
+      "source": "combined_models.csv",
+      "columns": [
+        "模型家族",
+        "规格数"
+      ]
+    }
+  },
+  "input_sha256": {
+    "policy_projection_identity.csv": "3d6d03b5b10842a617639b6f0e7d0335b5d378caaddcef379022bf12c380a513",
+    "comparison_models.csv": "dd941c5895e4a025ed7d0a14bec3e83724bf78203c5996061e46741c86ac6471",
+    "data_quality_exclusions.csv": "a42f69ea2e9954be8d10c80c05fafee11ee1dad4bc9f73dccaf4d05c39821d51",
+    "combined_models.csv": "e4f76aaece97a2809ce48d2d26b461471abccdabcad4f89fee94065956d95966",
+    "combined_coefficients.csv": "f23d4f6e1c4d9658fe1a6f0ac48333d8319c3934e06b6dc48c76fac3e3ee8c46",
+    "partial_contributions.csv": "d9142c5b73f051fc35d12ad95f38dcceeb55da7f50492e58f128771d09fb10cb",
+    "company_data_inventory.csv": "437853b0f0041d69c3fe243f15434c39c3b7295ef9113a5de0b7cd39057b2087",
+    "incremental_sector_contribution.csv": "19fc12af21adc24a834df45d5c509531ff6fda4bf0527bc7b7eb93827b8c2051"
+  },
+  "frozen_analysis_commit": "cf9bf76df9fac28d529deb0d6b65867b84fe576f",
+  "interpretation": "Existing frozen estimates are expanded; tables are extracted without parameter search or new market downloads."
+}
