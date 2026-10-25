@@ -41,3 +41,16 @@
 | 06 | 日收益模型的条件解释度 | [PNG](../finance_study/extension/figures/06_daily_controls.png) / [SVG](../finance_study/extension/figures/06_daily_controls.svg) | [PNG](../finance_study/extension/figures/zh-CN/06_daily_controls.png) / [SVG](../finance_study/extension/figures/zh-CN/06_daily_controls.svg) |
 
 原稿图号映射见`finance_study/outputs/figure_number_mapping.csv`；英文与中文逐项翻译及输入数据哈希见扩展outputs目录的`figure_translation_dictionary.csv`和`figure_translation_validation.json`。
+
+## 当前半导体报告的正文插图
+
+| 正文图号 | 扩展图 | 主题 |
+| --- | --- | --- |
+| 图1 | 06_daily_controls | [台积电日收益模型的同期条件拟合](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_01_daily_controls.png) |
+| 图2 | 03_revenue_updates | [营收更新与公告日收益的条件关联](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_02_revenue_updates.png) |
+| 图3 | 04_policy_path | [政策沟通窗口的利率期货修正与股票全日收益](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_03_policy_path.png) |
+| 图4 | 05_information_residuals | [营收公告与政策事件的残差关系](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_04_information_residuals.png) |
+| 图5 | 01_balanced_transmission | [共同日期样本的半导体跨市场联系](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_05_balanced_transmission.png) |
+| 图6 | 02_holdout_comparison | [2022—2025年留出期的行业信息增量](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_06_holdout_comparison.png) |
+
+正文复用上述6幅既有中文图，并附SVG。英文原图、中文原图及绘图代码保留原路径；图号映射与逐文件校验值见REPORT分支的 `finance_study/figures/current/figure_manifest.json`。

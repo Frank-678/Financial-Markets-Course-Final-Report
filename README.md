@@ -46,3 +46,5 @@ python extension/run_analysis.py
 [数据分支](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/STATISTICS) · [作业要求](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ASSIGNMENT) · [报告](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/REPORT)
 
 更新时间：2026-10-25。
+
+当前[Markdown正文](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)已嵌入6幅中文PNG，并提供SVG；正文图号与研究图号的对应关系见[图像目录](docs/figure_index.md)。
