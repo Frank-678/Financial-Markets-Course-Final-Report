@@ -21,4 +21,18 @@
 
 较大历史压缩包的分卷文件名以`.part001`、`.part002`结尾。在仓库根目录运行`python archives/reassemble.py`即可恢复完整ZIP，脚本逐卷和整包校验SHA-256。原始表格已全部单独归档，浏览数据无需先重组压缩包。
 
-分析代码、图表和公式见[ANALYSIS](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ANALYSIS)，作业要求见[ASSIGNMENT](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ASSIGNMENT)，既有报告见[REPORT](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/REPORT)。
+分析代码、图表和公式见[ANALYSIS](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ANALYSIS)，作业要求见[ASSIGNMENT](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ASSIGNMENT)，当前报告及历史稿见[REPORT](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/REPORT)。
+
+## 当前 Markdown 报告的数据入口
+
+[报告正文](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md) · [分析过程](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/ANALYSIS/docs/report_analysis_process.md)
+
+| 输入 | 用途 |
+| --- | --- |
+| `finance_study/extension/data/revenue_event_panel.csv` | 营收更新、AR(1)参考误差与公告日收益 |
+| `finance_study/extension/data/policy_robust_panel.csv` | 当次目标意外、季度利率期货与股票收益 |
+| `finance_study/extension/data/asian_balanced_panel.csv` | 八只股票共同日期的开盘比较 |
+| `finance_study/extension/data/TSMC_intraday_panel.csv` | 台积电纯价格日内/隔夜及时间留出检验 |
+| `finance_study/extension/data/SMIC_paired_panel.csv` | 同公司两地股票的历史比较 |
+
+所用输入固定于 `701b09a27a997baec49c3939ae63b97dffac8462`。文件版本、字节数及校验值见[报告来源清单](docs/current_report_sources.json)。此轮整理新增来源映射，历史输入保持原样。更新时间：2026-10-25。

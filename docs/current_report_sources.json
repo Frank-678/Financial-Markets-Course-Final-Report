@@ -1,0 +1,56 @@
+{
+  "report": "finance_study/outputs/金融市场学_半导体跨市场定价报告.md",
+  "branch": "STATISTICS",
+  "input_commit": "701b09a27a997baec49c3939ae63b97dffac8462",
+  "sample_end": "2025-12-31",
+  "files": [
+    {
+      "path": "finance_study/extension/data/revenue_event_panel.csv",
+      "bytes": "61223",
+      "sha256": "e7d54f80176acfa22fb0e4bc3ed1fe4c6545d1cb526eec01ab910c082d35e1cf",
+      "git_blob_sha": "8cb7964e0cb2a6c13584465991a1b6cb12a359da"
+    },
+    {
+      "path": "finance_study/extension/data/policy_robust_panel.csv",
+      "bytes": "121209",
+      "sha256": "2bd5e9085f757fe3ab4d680524bc3c487f64c243ffb2967d09a32aa479e128fb",
+      "git_blob_sha": "c985ab84593c3290dceaa07c149825596e1c5649"
+    },
+    {
+      "path": "finance_study/extension/data/asian_balanced_panel.csv",
+      "bytes": "3198912",
+      "sha256": "343c264e049b4a7faf47c99d9b2551ae9c048afb8ddcc0d211cf19e6d93eb2ad",
+      "git_blob_sha": "92409cdd6b8b258ade5c61abe7a23f924c51da9f"
+    },
+    {
+      "path": "finance_study/extension/data/TSMC_intraday_panel.csv",
+      "bytes": "420193",
+      "sha256": "f9f69e29da79d87bc10add73c0d3a93fa598d71090607bb2b2f3efca15efa3f6",
+      "git_blob_sha": "f2c3e913ec922d6b515957a9099652c673bef65c"
+    },
+    {
+      "path": "finance_study/extension/data/SMIC_paired_panel.csv",
+      "bytes": "1152576",
+      "sha256": "16b59b86736dbeaa0ae4434051fe7897a5683f0e6faa336551da78877a5f3144",
+      "git_blob_sha": "c92e7e77146f64af6fe42ae4265eeccb84f68aaf"
+    },
+    {
+      "path": "finance_study/data/tsmc_monthly_revenue.csv",
+      "bytes": "11652",
+      "sha256": "d2ae02f2bfaa4e2e7cfd4677f9fec6ab79dc7a9a5fe675596fa627a2e1aa8693",
+      "git_blob_sha": "723b284cf5c9a20a2c2cbe1b6efb995e8a69df6d"
+    },
+    {
+      "path": "finance_study/data/tsmc_event_calendar.csv",
+      "bytes": "15377",
+      "sha256": "608aaaad3896632f9b136cf534d8cf982cbf22eaa98c82ccf76d86d5ab253792",
+      "git_blob_sha": "53644b7d4ecf9650e0759116426f329b821fb0ff"
+    },
+    {
+      "path": "finance_study/extension/raw/USMPD.xlsx",
+      "bytes": "198422",
+      "sha256": "f02bfcbf80cf597548d4fccb5a80b30cb1f4373a7d50e26fd1def097d43df1aa",
+      "git_blob_sha": "c5153891bd63c0b6504a77dcbc5b8db372460e1c"
+    }
+  ]
+}
