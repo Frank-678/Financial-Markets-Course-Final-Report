@@ -1,14 +1,29 @@
-# 此前已生成的报告
+# 金融市场学课程报告
 
-本分支仅上传先前已生成的两个版本，Word原文件保持字节不变；本次没有生成新版报告。
+## 当前报告
 
-| 版本 | Word | Markdown源稿 |
+[金融市场学_半导体跨市场定价报告.md](finance_study/outputs/金融市场学_半导体跨市场定价报告.md)
+
+题目：**营收更新、利率预期与半导体股票跨市场定价——基于台积电及亚洲同业的比较研究**。
+
+正文约4500字，含238字摘要、5个关键词、7个编号公式、两张数据表及9条参考文献。原 TXT 正文已转换为 Markdown，内容与统计口径保持一致；历史研究截至2025年。
+
+| 正文内容 | 分析口径 |
+| --- | --- |
+| 营收更新 | 142次公告；控制大盘与行业共同波动 |
+| 利率期货 | 133个有效政策事件交易日；区分当次目标意外与较远期合约利率修正 |
+| 跨市场比较 | 八只亚洲股票、1019个共同日期、743个共同留出日期 |
+| 台积电专门模型 | 纯价格模型、901个留出开盘日、R²约0.6504 |
+
+[分析过程](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/ANALYSIS/docs/report_analysis_process.md) · [复核结果](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ANALYSIS/finance_study/extension/outputs/report_verification) · [数据](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/STATISTICS) · [作业要求](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ASSIGNMENT)
+
+## 历史报告
+
+| 版本 | Word | Markdown |
 | --- | --- | --- |
-| 课程研究稿 | [金融市场学_课程研究稿.docx](finance_study/outputs/金融市场学_课程研究稿.docx) | [源稿](finance_study/outputs/金融市场学_课程研究稿.md) |
-| 扩展研究稿 | [金融市场学_扩展研究稿.docx](finance_study/outputs/金融市场学_扩展研究稿.docx) | [源稿](finance_study/outputs/金融市场学_扩展研究稿.md) |
+| 早期课程研究稿 | [Word](finance_study/outputs/金融市场学_课程研究稿.docx) | [源稿](finance_study/outputs/金融市场学_课程研究稿.md) |
+| 早期扩展研究稿 | [Word](finance_study/outputs/金融市场学_扩展研究稿.docx) | [源稿](finance_study/outputs/金融市场学_扩展研究稿.md) |
 
-保留两版对应的26幅图和原始字数/公式等指标。Markdown中的相对图像链接保持可用。
+两份历史报告以美联储、国债统一价格拍卖与台积电为线索，保留原文件及对应26幅图。其范围区别于当前半导体报告。逐文件校验值见 `ARCHIVE_MANIFEST.csv`。
 
-这两版是早期以美联储、国债统一价格拍卖和台积电为线索形成的历史成稿。后续半导体扩展研究数据和新结论归档在STATISTICS、ANALYSIS分支，未写入这两份旧报告。
-
-文件哈希见`ARCHIVE_MANIFEST.csv`。此清单用于核对归档字节，不表示重新评审或更新原报告结论。
+更新时间：2026-10-25。
