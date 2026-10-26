@@ -1,0 +1,58 @@
+[
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/data/fred_DGS10.csv",
+    "git_blob": "c548e0d13b282241f416c20247f999acb856d5ab",
+    "size": 65708,
+    "sha256": "9668f17e82736bd32367c946b215f5055059ca785daa73f571500a5e60e59817"
+  },
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/data/tsmc_monthly_revenue.csv",
+    "git_blob": "723b284cf5c9a20a2c2cbe1b6efb995e8a69df6d",
+    "size": 11652,
+    "sha256": "d2ae02f2bfaa4e2e7cfd4677f9fec6ab79dc7a9a5fe675596fa627a2e1aa8693"
+  },
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/extension/data/TSMC_intraday_panel.csv",
+    "git_blob": "f2c3e913ec922d6b515957a9099652c673bef65c",
+    "size": 420193,
+    "sha256": "f9f69e29da79d87bc10add73c0d3a93fa598d71090607bb2b2f3efca15efa3f6"
+  },
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/extension/data/fred_VIXCLS.csv",
+    "git_blob": "c506bd82e67e2aa66d8d08659332d8fd8b852141",
+    "size": 69875,
+    "sha256": "5fd67791b652849fb4d8e5df2e47e3cf4dbe9d14c4e01f3dfe755869f9739feb"
+  },
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/extension/data/policy_robust_panel.csv",
+    "git_blob": "c985ab84593c3290dceaa07c149825596e1c5649",
+    "size": 121209,
+    "sha256": "2bd5e9085f757fe3ab4d680524bc3c487f64c243ffb2967d09a32aa479e128fb"
+  },
+  {
+    "branch": "STATISTICS",
+    "commit": "55b9a128b1392e5f3aafe48d97cf36220a5ff7fb",
+    "path": "finance_study/extension/data/revenue_event_panel.csv",
+    "git_blob": "8cb7964e0cb2a6c13584465991a1b6cb12a359da",
+    "size": 61223,
+    "sha256": "e7d54f80176acfa22fb0e4bc3ed1fe4c6545d1cb526eec01ab910c082d35e1cf"
+  },
+  {
+    "branch": "ANALYSIS",
+    "commit": "956a37d01e934a9ce45040a6c8d84068a73f8bfe",
+    "path": "finance_study/extension/verify_report.py",
+    "git_blob": "cb10caa93d2cbff843af19a964e8bba11f6e5ea9",
+    "size": 13114,
+    "sha256": "900f78cdbb5eda1b0686a678bc8b06ab86c00220e6d71b17df6ca8faecdb9a57"
+  }
+]

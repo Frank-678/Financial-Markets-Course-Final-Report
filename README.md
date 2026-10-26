@@ -1,5 +1,11 @@
 # 数据与来源材料
 
+## 2026-10-26新增官方营收数据
+
+[2026年1—9月营收与来源](finance_study/experiments/20261026/sources/)：9个月合计3,898,727百万新台币，未经审计；附官方页面快照、提取数据、哈希与第四季度美元营收指引。历史股票价格保持冻结，未新增2026年股票行情。
+
+[计算与回测](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/tree/ANALYSIS/finance_study/experiments/20261026)区分历史事实、当期估计、未来预测与公司经营指引。
+
 归档研究所用的原始数值材料、行情快照、清洗面板、公告日历、来源目录和两份研究数据包。文件按原研究目录保留，未刷新行情或重估模型。
 
 | 位置 | 内容 |
@@ -40,3 +46,4 @@
 ## 详尽研究版的数据口径
 
 [课程版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)与[详尽研究版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告_详尽研究版.md)共用现有冻结输入，历史样本仍截至2025年。详尽版18张证据表来自ANALYSIS既有结果，未新增市场下载或改写原始价格。
+
