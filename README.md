@@ -1,5 +1,11 @@
 # 金融市场学课程报告
 
+## 数学、图表与预测补充（2026-10-26）
+
+[扩展实验报告](finance_study/outputs/research_20261026/README.md) · [幅度、速度、加速度与概率分布](finance_study/outputs/research_20261026/mathematical_dynamics.md) · [已执行笔记本](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/ANALYSIS/finance_study/experiments/20261026/research_notebook.ipynb)
+
+新增18幅中文图、条件关系式及一至三阶导数、时间差分、机器学习比较与未来营收概率表。每项结论附样本、量纲和验证边界；本补充稿与下方课程版、详尽版分别保留。
+
 ## 详尽研究版与课程版
 
 | 版本 | 正文与用途 |
@@ -42,3 +48,4 @@ Word仅整理4500字左右课程版，采用A4纸，正文宋体小四、英文�
 ## 当前正文插图
 
 [6幅中文图及SVG目录](finance_study/figures/current/README.md)。图号、说明、样本和来源均在正文对应位置列明；使用同分支相对路径，下载完整目录后可离线显示。
+
