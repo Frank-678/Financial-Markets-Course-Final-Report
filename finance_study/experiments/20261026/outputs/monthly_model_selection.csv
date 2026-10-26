@@ -1,0 +1,5 @@
+model,validation_log_rmse
+GrowthAR1,0.107713882327
+GrowthAR2Ridge,0.115129706847
+GrowthPersistence,0.117927798056
+SeasonalNaive,0.180436580607

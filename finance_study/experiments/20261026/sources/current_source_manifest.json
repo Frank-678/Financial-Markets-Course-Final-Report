@@ -1,0 +1,20 @@
+{
+  "access_date": "2026-10-26",
+  "unit": "million NTD",
+  "table_url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+  "release_url": "https://pr.tsmc.com/english/news/3343",
+  "latest_revenue_month": "2026-09",
+  "latest_release_date": "2026-10-08",
+  "unavailable_months": [
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "ytd_total": 3898727,
+  "unaudited": true,
+  "extract_method": "pandas.read_html; sum and previous-year YoY checked",
+  "raw_sha256": {
+    "tsmc_2026_revenue.html": "764ba31c1b3e32c2ab8c7ec67277194f8fa82926235c7ef03900b15c7f375a98",
+    "tsmc_september_release.html": "f93debe8053322c94b6c655b7d8e7b296d25373351ddc837adac9a61fad1af06"
+  }
+}

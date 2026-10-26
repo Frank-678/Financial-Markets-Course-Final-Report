@@ -1,0 +1,13 @@
+{
+  "source_url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+  "source_title": "TSMC Reports Third Quarter EPS of NT$29.43",
+  "published_date": "2026-10-15",
+  "access_date": "2026-10-26",
+  "page": 1,
+  "period": "2026Q4",
+  "revenue_low_billion_usd": 52.3,
+  "revenue_high_billion_usd": 54.3,
+  "fx_assumption_ntd_per_usd": 31.8,
+  "role": "Independent public outlook benchmark, reviewed after the time-series model was specified; not a training label or realized outcome. NTD conversion is an analyst scenario using the release's stated exchange-rate assumption.",
+  "uncertainty_type": "Management guidance range, not a statistical prediction interval"
+}

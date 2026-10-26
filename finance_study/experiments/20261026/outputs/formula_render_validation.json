@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "file": "README.md",
+      "formulas": 25
+    },
+    {
+      "file": "mathematical_dynamics.md",
+      "formulas": 66
+    }
+  ],
+  "passed": true
+}

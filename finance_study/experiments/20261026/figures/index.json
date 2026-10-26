@@ -1,0 +1,158 @@
+[
+  {
+    "key": "01_theory_sensitivity",
+    "title": "贴现模型的非线性：从公式推导敏感度",
+    "note": "理论参数演算，不是台积电实测估值。固定下一期股利，要求 k＞g；左图屏蔽 k−g＜0.5个百分点的区域。\n价格敏感度与曲率分别对应一阶、二阶导数的绝对值。",
+    "source_tables": [
+      "Gordon growth model; parameter grid in make_figures.py"
+    ]
+  },
+  {
+    "key": "02_revenue_curves",
+    "title": "营收更新的线性、弯曲与不对称响应",
+    "note": "2014—2025年，各142次公告；控制同期大盘与行业收益，曲线以零更新为参照，不含截距。\n仅展示更新量2.5%—97.5%分位范围；置信带采用HAC(3)，不是未来单次收益的预测区间。",
+    "source_tables": [
+      "response_curves.csv"
+    ]
+  },
+  {
+    "key": "04_policy_curves",
+    "title": "政策路径修正的非线性与不对称检验",
+    "note": "2010—2025年，133个政策事件；控制当次目标利率意外，置信带为HAC(1)条件均值区间。\n期货为政策沟通窗口，股票为全日收益；曲线不能解释为识别出的因果冲击响应。",
+    "source_tables": [
+      "response_curves.csv"
+    ]
+  },
+  {
+    "key": "03_power_uncertainty",
+    "title": "幂次估计的不确定性",
+    "note": "函数为 sgn(u)|u|^p，允许营收更新为负；400次长度6的事件移动块重抽样，p约束在[0.25,3]。\n大量结果落在约束边界，表明形状辨识较弱；点估计不能据此确立平方律或其他普遍幂律。",
+    "source_tables": [
+      "power_bootstrap.csv",
+      "power_exponents.csv"
+    ]
+  },
+  {
+    "key": "05_state_dependence",
+    "title": "利率状态与营收信息响应",
+    "note": "基准142次公告，u按10个百分点计，利率按百分点计；本轮13项新增检验的BH校正q＝0.0336。\n右侧为发现信号后补做的诊断，非独立确认样本；分时期表现不同，不能解释为利率的因果作用。",
+    "source_tables": [
+      "yield_state_marginal_response.csv",
+      "yield_state_sensitivity.csv"
+    ]
+  },
+  {
+    "key": "06_state_stability",
+    "title": "利率状态关系的稳定性与样本分布",
+    "note": "逐年剔除后仍以剩余事件估计相同模型；区间使用HAC(3)。\n较高利率集中在后期，利率状态与时代背景难以完全分开；所有诊断均保留，未另行挑选样本。",
+    "source_tables": [
+      "yield_state_sensitivity.csv",
+      "revenue_event_inputs.csv"
+    ]
+  },
+  {
+    "key": "07_rolling_coefficients",
+    "title": "跨市场价格信息的滚动关联",
+    "note": "2014—2025年；每252个有效开盘样本估计一次，以20个样本为步长；阴影为95% HAC(5)区间。\n每个窗口同时包含五个既定价格特征；重叠窗口不构成相互独立的重复检验。",
+    "source_tables": [
+      "rolling_coefficients.csv"
+    ]
+  },
+  {
+    "key": "08_prediction_models",
+    "title": "预测模型的共同样本比较",
+    "note": "五个价格特征完全相同；超参数只使用2019—2021年向前验证；回测阶段按年更新训练集。\n2022—2025年已在前轮探索中查看，属于历史探索回测；R²与误差改善均不是交易收益。",
+    "source_tables": [
+      "daily_metrics.csv",
+      "daily_selected_parameters.csv"
+    ]
+  },
+  {
+    "key": "09_yearly_errors",
+    "title": "预测误差的年度差异",
+    "note": "每年模型仅使用此前的观测重新训练；不同模型比较同一组目标开盘日。\n各年样本数：2022年229、2023年222、2024年225、2025年225。",
+    "source_tables": [
+      "daily_metrics.csv"
+    ]
+  },
+  {
+    "key": "10_information_and_uncertainty",
+    "title": "信息增量与模型误差的不确定性",
+    "note": "左图使用相同年度划分重新训练删变量模型；右图为2000次长度20的配对移动块重抽样。\n区间条件于已拟合的预测，不包含重新选模型的不确定性；区间跨零时不判定存在稳定差异。",
+    "source_tables": [
+      "daily_metrics.csv",
+      "daily_paired_error_comparison.csv"
+    ]
+  },
+  {
+    "key": "11_opening_prediction_intervals",
+    "title": "历史开盘预测及区间：最后80个回测样本",
+    "note": "模型由2022年之前的验证期选定，未因后期线性模型更优而换模。图中为2025年历史预测，不是当前市场预测。\n区间由此前252个已实现误差校准，并按预测前20个有效样本的波动率缩放。",
+    "source_tables": [
+      "daily_prediction_intervals.csv"
+    ]
+  },
+  {
+    "key": "12_revenue_backtest",
+    "title": "月营收预测的历史检验与2026年新增数据",
+    "note": "模型依据2018—2021年验证误差选定为AR(1)，未根据2026年成绩改选。仅使用当时已公布月份及以前的营收。\n2026年官方数字未经审计；历史序列不是逐期修订档案，9个月的新检验不足以证明长期稳定性。",
+    "source_tables": [
+      "monthly_prediction_intervals.csv",
+      "monthly_metrics.csv"
+    ]
+  },
+  {
+    "key": "13_future_revenue",
+    "title": "尚未公布的营收估计、未来预测与公开指引",
+    "note": "10月为当期估计，11—12月为未来预测；只使用截至9月已公布的月营收，区间按各步长历史误差校准。\n公司指引为52.3—54.3十亿美元，按发布稿汇率假设31.8换算；指引范围不是统计区间。\n三个月点估计之和不是季度分布中位数，月度区间不可直接相加为季度预测区间。",
+    "source_tables": [
+      "future_revenue_forecasts.csv",
+      "monthly_combined_observations.csv",
+      "sources/management_guidance_2026q4.json"
+    ]
+  },
+  {
+    "key": "14_interval_calibration",
+    "title": "预测区间的实际覆盖率",
+    "note": "所有区间只用预测时已经实现的误差校准；月营收图示一步预测，其他步长完整结果保存在CSV。\n名义95%不代表保证覆盖95%；2026年月营收一步区间只覆盖8/9个月，样本仍很小。",
+    "source_tables": [
+      "daily_interval_coverage.csv",
+      "monthly_interval_coverage.csv"
+    ]
+  },
+  {
+    "key": "15_time_derivatives",
+    "title": "营收的水平、速度、加速度与三阶变化",
+    "note": "2013—2026年9月完整序列计算，展示2024年以来；每期为一个月，差分使用过去月份。\n各面板量纲不同。原始营收未作完整季节调整，高阶差分不能单独视为潜在经营趋势。",
+    "source_tables": [
+      "monthly_dynamics.csv"
+    ]
+  },
+  {
+    "key": "16_response_derivatives",
+    "title": "三次拟合式的导数及其不确定性",
+    "note": "142次台积电公告；横轴限定样本更新的5%—95%范围；阴影为逐点95% HAC(3)区间，未经多重校正。\n新增平方、立方的联合检验BH q＝0.168，未通过本轮校正；图示曲率不是已经确立的规律。",
+    "source_tables": [
+      "response_derivatives.csv",
+      "hypothesis_tests.csv"
+    ]
+  },
+  {
+    "key": "17_dynamic_decay",
+    "title": "条件路径：偏离幅度每月保留70.8%",
+    "note": "φ＝0.707678，模型半衰期约2.00个月；这是同比对数增长偏离模型均衡的衰减，不是营收每月下降29.2%。\n三条标准化差分曲线完全重合是AR(1)的代数性质；h＞3不构成新增营收预测，未计入参数与结构变化。",
+    "source_tables": [
+      "ar1_dynamic_path.csv",
+      "dynamic_parameters.json"
+    ]
+  },
+  {
+    "key": "18_probability_distributions",
+    "title": "从一个点扩展到频率表与预测分布",
+    "note": "左：观测区间的历史频率，不直接等于下一次概率。右：按步长平移最近60个已实现对数预测误差。\n未预设正态分布；依赖误差机制可延续的假设。各月为边际分布，不据此推出季度联合概率。",
+    "source_tables": [
+      "observed_distribution_bins.csv",
+      "forecast_empirical_scenarios.csv"
+    ]
+  }
+]

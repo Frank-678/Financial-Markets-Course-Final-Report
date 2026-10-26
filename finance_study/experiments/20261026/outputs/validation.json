@@ -1,0 +1,448 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "statsmodels_revenue_TSM_linear_beta",
+      "status": "passed",
+      "max_abs_error": 8.778533455711113e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_linear_se",
+      "status": "passed",
+      "max_abs_error": 3.4136582449662e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_linear_p",
+      "status": "passed",
+      "max_abs_error": 5.399847236020605e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_quadratic_beta",
+      "status": "passed",
+      "max_abs_error": 8.940626017306386e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_quadratic_se",
+      "status": "passed",
+      "max_abs_error": 4.758138327787265e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_quadratic_p",
+      "status": "passed",
+      "max_abs_error": 3.100630863173137e-12
+    },
+    {
+      "check": "statsmodels_revenue_TSM_cubic_beta",
+      "status": "passed",
+      "max_abs_error": 7.90589815835574e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_cubic_se",
+      "status": "passed",
+      "max_abs_error": 2.5589252938829077e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_cubic_p",
+      "status": "passed",
+      "max_abs_error": 5.15998355155034e-12
+    },
+    {
+      "check": "statsmodels_revenue_TSM_asymmetric_beta",
+      "status": "passed",
+      "max_abs_error": 4.454214774796128e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_asymmetric_se",
+      "status": "passed",
+      "max_abs_error": 2.4763524564264117e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_asymmetric_p",
+      "status": "passed",
+      "max_abs_error": 2.2091217743991365e-12
+    },
+    {
+      "check": "statsmodels_revenue_TSM_yield_state_beta",
+      "status": "passed",
+      "max_abs_error": 6.939449015419541e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_yield_state_se",
+      "status": "passed",
+      "max_abs_error": 5.289657600826558e-13
+    },
+    {
+      "check": "statsmodels_revenue_TSM_yield_state_p",
+      "status": "passed",
+      "max_abs_error": 3.306868667785068e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_linear_beta",
+      "status": "passed",
+      "max_abs_error": 2.588596004216015e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_linear_se",
+      "status": "passed",
+      "max_abs_error": 8.592015987574086e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_linear_p",
+      "status": "passed",
+      "max_abs_error": 4.611977466595363e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_quadratic_beta",
+      "status": "passed",
+      "max_abs_error": 3.693267913718046e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_quadratic_se",
+      "status": "passed",
+      "max_abs_error": 9.819506319175275e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_quadratic_p",
+      "status": "passed",
+      "max_abs_error": 2.2608581673466688e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_cubic_beta",
+      "status": "passed",
+      "max_abs_error": 2.752686967255613e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_cubic_se",
+      "status": "passed",
+      "max_abs_error": 9.718476023934386e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_cubic_p",
+      "status": "passed",
+      "max_abs_error": 1.9901302827918244e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_asymmetric_beta",
+      "status": "passed",
+      "max_abs_error": 1.8525181388895362e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_asymmetric_se",
+      "status": "passed",
+      "max_abs_error": 2.592093206743584e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_asymmetric_p",
+      "status": "passed",
+      "max_abs_error": 2.5914825840800404e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_yield_state_beta",
+      "status": "passed",
+      "max_abs_error": 3.575806317712704e-12
+    },
+    {
+      "check": "statsmodels_revenue_ASML_yield_state_se",
+      "status": "passed",
+      "max_abs_error": 8.886502644855909e-13
+    },
+    {
+      "check": "statsmodels_revenue_ASML_yield_state_p",
+      "status": "passed",
+      "max_abs_error": 5.03819208574896e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_linear_beta",
+      "status": "passed",
+      "max_abs_error": 7.196021556410415e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_linear_se",
+      "status": "passed",
+      "max_abs_error": 2.559730205575761e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_linear_p",
+      "status": "passed",
+      "max_abs_error": 3.3709146585181315e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_quadratic_beta",
+      "status": "passed",
+      "max_abs_error": 3.015143690277e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_quadratic_se",
+      "status": "passed",
+      "max_abs_error": 5.544231740373107e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_quadratic_p",
+      "status": "passed",
+      "max_abs_error": 3.100408818568212e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_cubic_beta",
+      "status": "passed",
+      "max_abs_error": 2.2575274982727933e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_cubic_se",
+      "status": "passed",
+      "max_abs_error": 7.404299395830094e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_cubic_p",
+      "status": "passed",
+      "max_abs_error": 2.0032309144824012e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_asymmetric_beta",
+      "status": "passed",
+      "max_abs_error": 7.926992395823618e-13
+    },
+    {
+      "check": "statsmodels_policy_TSM_asymmetric_se",
+      "status": "passed",
+      "max_abs_error": 6.092903959142859e-13
+    },
+    {
+      "check": "statsmodels_policy_TSM_asymmetric_p",
+      "status": "passed",
+      "max_abs_error": 2.615518912563175e-12
+    },
+    {
+      "check": "statsmodels_policy_TSM_volatility_state_beta",
+      "status": "passed",
+      "max_abs_error": 4.563571742721706e-13
+    },
+    {
+      "check": "statsmodels_policy_TSM_volatility_state_se",
+      "status": "passed",
+      "max_abs_error": 5.900835375882707e-13
+    },
+    {
+      "check": "statsmodels_policy_TSM_volatility_state_p",
+      "status": "passed",
+      "max_abs_error": 2.176175906143385e-12
+    },
+    {
+      "check": "statsmodels_opening_TSM_volatility_state_beta",
+      "status": "passed",
+      "max_abs_error": 4.68070027181966e-13
+    },
+    {
+      "check": "statsmodels_opening_TSM_volatility_state_se",
+      "status": "passed",
+      "max_abs_error": 4.921757446041397e-14
+    },
+    {
+      "check": "statsmodels_opening_TSM_volatility_state_p",
+      "status": "passed",
+      "max_abs_error": 1.2734258092450546e-13
+    },
+    {
+      "check": "wald_revenue_TSM_quadratic",
+      "status": "passed",
+      "max_abs_error": 2.7484681197620375e-12
+    },
+    {
+      "check": "wald_revenue_TSM_cubic",
+      "status": "passed",
+      "max_abs_error": 1.9382065397088866e-13
+    },
+    {
+      "check": "wald_revenue_TSM_asymmetric",
+      "status": "passed",
+      "max_abs_error": 2.7422508708241367e-12
+    },
+    {
+      "check": "wald_revenue_TSM_yield_state",
+      "status": "passed",
+      "max_abs_error": 2.3867626625095895e-14
+    },
+    {
+      "check": "wald_revenue_ASML_quadratic",
+      "status": "passed",
+      "max_abs_error": 9.127143485443412e-13
+    },
+    {
+      "check": "wald_revenue_ASML_cubic",
+      "status": "passed",
+      "max_abs_error": 9.78550573904613e-13
+    },
+    {
+      "check": "wald_revenue_ASML_asymmetric",
+      "status": "passed",
+      "max_abs_error": 1.425748408223626e-12
+    },
+    {
+      "check": "wald_revenue_ASML_yield_state",
+      "status": "passed",
+      "max_abs_error": 6.734335311620043e-13
+    },
+    {
+      "check": "wald_policy_TSM_quadratic",
+      "status": "passed",
+      "max_abs_error": 1.2729817200352045e-12
+    },
+    {
+      "check": "wald_policy_TSM_cubic",
+      "status": "passed",
+      "max_abs_error": 4.637124018103123e-13
+    },
+    {
+      "check": "wald_policy_TSM_asymmetric",
+      "status": "passed",
+      "max_abs_error": 9.915401832927273e-13
+    },
+    {
+      "check": "wald_policy_TSM_volatility_state",
+      "status": "passed",
+      "max_abs_error": 1.7463808177353712e-13
+    },
+    {
+      "check": "wald_opening_TSM_volatility_state",
+      "status": "passed",
+      "max_abs_error": 1.7785772854495008e-13
+    },
+    {
+      "check": "independent_BH_adjustment",
+      "status": "passed",
+      "max_abs_error": 1.666666804567285e-12
+    },
+    {
+      "check": "independent_QR_predictions_2022",
+      "status": "passed",
+      "max_abs_error": 4.916511642250043e-12
+    },
+    {
+      "check": "independent_QR_predictions_2023",
+      "status": "passed",
+      "max_abs_error": 4.810596365700803e-12
+    },
+    {
+      "check": "independent_QR_predictions_2024",
+      "status": "passed",
+      "max_abs_error": 4.944267217865672e-12
+    },
+    {
+      "check": "independent_QR_predictions_2025",
+      "status": "passed",
+      "max_abs_error": 4.966915767568025e-12
+    },
+    {
+      "check": "daily_score_HistGB",
+      "status": "passed",
+      "max_abs_error": 2.7462476737127872e-12
+    },
+    {
+      "check": "daily_score_HistoricalMean",
+      "status": "passed",
+      "max_abs_error": 3.1732394489836224e-12
+    },
+    {
+      "check": "daily_score_MLP",
+      "status": "passed",
+      "max_abs_error": 4.0534242629064465e-12
+    },
+    {
+      "check": "daily_score_OLS",
+      "status": "passed",
+      "max_abs_error": 3.859135233597044e-13
+    },
+    {
+      "check": "daily_score_OLS_Frozen2021",
+      "status": "passed",
+      "max_abs_error": 2.4502622153477205e-13
+    },
+    {
+      "check": "daily_score_OLS_no_ADR",
+      "status": "passed",
+      "max_abs_error": 1.9901857939430556e-12
+    },
+    {
+      "check": "daily_score_OLS_no_industry",
+      "status": "passed",
+      "max_abs_error": 5.827560656257447e-13
+    },
+    {
+      "check": "daily_score_OLS_no_intraday",
+      "status": "passed",
+      "max_abs_error": 4.46975789714088e-12
+    },
+    {
+      "check": "daily_score_QuadraticRidge",
+      "status": "passed",
+      "max_abs_error": 3.496980482964318e-12
+    },
+    {
+      "check": "daily_score_Ridge",
+      "status": "passed",
+      "max_abs_error": 5.713207684721056e-13
+    },
+    {
+      "check": "daily_score_Zero",
+      "status": "passed",
+      "max_abs_error": 2.276623334296346e-12
+    },
+    {
+      "check": "prediction_dates_unique_per_model",
+      "status": "passed"
+    },
+    {
+      "check": "prediction_training_strictly_prior",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_closed_form_future",
+      "status": "passed",
+      "max_abs_error": 3.580935299396515e-07
+    },
+    {
+      "check": "future_months_not_observed",
+      "status": "passed"
+    },
+    {
+      "check": "source_total_2026",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_information_precedes_target",
+      "status": "passed"
+    },
+    {
+      "check": "all_AR1_backtests_closed_form",
+      "status": "passed",
+      "n": 312
+    },
+    {
+      "check": "daily_prediction_intervals.csv_nested_intervals",
+      "status": "passed"
+    },
+    {
+      "check": "daily_interval_coverage.csv_recalculated",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_prediction_intervals.csv_nested_intervals",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_interval_coverage.csv_recalculated",
+      "status": "passed"
+    },
+    {
+      "check": "fourteen_figures",
+      "status": "passed"
+    },
+    {
+      "check": "figure_files_integrity",
+      "status": "passed",
+      "n": 28
+    }
+  ],
+  "n_checks": 90,
+  "scope": "Independent statsmodels HAC/Wald/BH, QR price predictions, closed-form monthly forecasts, scores, dates and figure integrity. Visual checks are separate.",
+  "final_training_warnings": 0
+}

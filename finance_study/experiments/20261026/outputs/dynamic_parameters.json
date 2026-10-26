@@ -1,0 +1,12 @@
+{
+  "a": 0.050120093336414914,
+  "phi": 0.7076777036714872,
+  "equilibrium_log_growth": 0.17145491112347372,
+  "last_log_growth": 0.43598733856307526,
+  "excess": 0.26453242743960154,
+  "monthly_excess_decay_pct": 29.23222963285128,
+  "half_life_months": 2.0046683557915586,
+  "equilibrium_simple_yoy_pct": 18.703061964860684,
+  "scope": "Fixed-parameter AR1 conditional central path, not a structural law",
+  "long_horizon_plot": "Algebraic illustration only; published revenue forecasts stop at h=3"
+}

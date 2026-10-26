@@ -54,3 +54,27 @@
 | 图6 | 02_holdout_comparison | [2022—2025年留出期的行业信息增量](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/figures/current/fig_06_holdout_comparison.png) |
 
 正文复用上述6幅既有中文图，并附SVG。英文原图、中文原图及绘图代码保留原路径；图号映射与逐文件校验值见REPORT分支的 `finance_study/figures/current/figure_manifest.json`。
+
+
+## 2026-10-26新增18幅研究图
+
+| 文件 | 主题 | 格式 |
+| --- | --- | --- |
+| 01_theory_sensitivity | 贴现模型的非线性：从公式推导敏感度 | [PNG](../finance_study/experiments/20261026/figures/01_theory_sensitivity.png) / [SVG](../finance_study/experiments/20261026/figures/01_theory_sensitivity.svg) |
+| 02_revenue_curves | 营收更新的线性、弯曲与不对称响应 | [PNG](../finance_study/experiments/20261026/figures/02_revenue_curves.png) / [SVG](../finance_study/experiments/20261026/figures/02_revenue_curves.svg) |
+| 04_policy_curves | 政策路径修正的非线性与不对称检验 | [PNG](../finance_study/experiments/20261026/figures/04_policy_curves.png) / [SVG](../finance_study/experiments/20261026/figures/04_policy_curves.svg) |
+| 03_power_uncertainty | 幂次估计的不确定性 | [PNG](../finance_study/experiments/20261026/figures/03_power_uncertainty.png) / [SVG](../finance_study/experiments/20261026/figures/03_power_uncertainty.svg) |
+| 05_state_dependence | 利率状态与营收信息响应 | [PNG](../finance_study/experiments/20261026/figures/05_state_dependence.png) / [SVG](../finance_study/experiments/20261026/figures/05_state_dependence.svg) |
+| 06_state_stability | 利率状态关系的稳定性与样本分布 | [PNG](../finance_study/experiments/20261026/figures/06_state_stability.png) / [SVG](../finance_study/experiments/20261026/figures/06_state_stability.svg) |
+| 07_rolling_coefficients | 跨市场价格信息的滚动关联 | [PNG](../finance_study/experiments/20261026/figures/07_rolling_coefficients.png) / [SVG](../finance_study/experiments/20261026/figures/07_rolling_coefficients.svg) |
+| 08_prediction_models | 预测模型的共同样本比较 | [PNG](../finance_study/experiments/20261026/figures/08_prediction_models.png) / [SVG](../finance_study/experiments/20261026/figures/08_prediction_models.svg) |
+| 09_yearly_errors | 预测误差的年度差异 | [PNG](../finance_study/experiments/20261026/figures/09_yearly_errors.png) / [SVG](../finance_study/experiments/20261026/figures/09_yearly_errors.svg) |
+| 10_information_and_uncertainty | 信息增量与模型误差的不确定性 | [PNG](../finance_study/experiments/20261026/figures/10_information_and_uncertainty.png) / [SVG](../finance_study/experiments/20261026/figures/10_information_and_uncertainty.svg) |
+| 11_opening_prediction_intervals | 历史开盘预测及区间：最后80个回测样本 | [PNG](../finance_study/experiments/20261026/figures/11_opening_prediction_intervals.png) / [SVG](../finance_study/experiments/20261026/figures/11_opening_prediction_intervals.svg) |
+| 12_revenue_backtest | 月营收预测的历史检验与2026年新增数据 | [PNG](../finance_study/experiments/20261026/figures/12_revenue_backtest.png) / [SVG](../finance_study/experiments/20261026/figures/12_revenue_backtest.svg) |
+| 13_future_revenue | 尚未公布的营收估计、未来预测与公开指引 | [PNG](../finance_study/experiments/20261026/figures/13_future_revenue.png) / [SVG](../finance_study/experiments/20261026/figures/13_future_revenue.svg) |
+| 14_interval_calibration | 预测区间的实际覆盖率 | [PNG](../finance_study/experiments/20261026/figures/14_interval_calibration.png) / [SVG](../finance_study/experiments/20261026/figures/14_interval_calibration.svg) |
+| 15_time_derivatives | 营收的水平、速度、加速度与三阶变化 | [PNG](../finance_study/experiments/20261026/figures/15_time_derivatives.png) / [SVG](../finance_study/experiments/20261026/figures/15_time_derivatives.svg) |
+| 16_response_derivatives | 三次拟合式的导数及其不确定性 | [PNG](../finance_study/experiments/20261026/figures/16_response_derivatives.png) / [SVG](../finance_study/experiments/20261026/figures/16_response_derivatives.svg) |
+| 17_dynamic_decay | 条件路径：偏离幅度每月保留70.8% | [PNG](../finance_study/experiments/20261026/figures/17_dynamic_decay.png) / [SVG](../finance_study/experiments/20261026/figures/17_dynamic_decay.svg) |
+| 18_probability_distributions | 从一个点扩展到频率表与预测分布 | [PNG](../finance_study/experiments/20261026/figures/18_probability_distributions.png) / [SVG](../finance_study/experiments/20261026/figures/18_probability_distributions.svg) |

@@ -1,0 +1,13 @@
+series,band_pp,count,denominator,empirical_frequency
+actual_opening_gap_pp,小于−2,59,901,0.0654827968923
+actual_opening_gap_pp,"[−2, −1)",111,901,0.123196448391
+actual_opening_gap_pp,"[−1, 0)",215,901,0.238623751387
+actual_opening_gap_pp,"[0, 1)",294,901,0.326304106548
+actual_opening_gap_pp,"[1, 2)",141,901,0.156492785794
+actual_opening_gap_pp,不小于2,81,901,0.0899001109878
+OLS_prediction_error_pp,小于−2,14,901,0.015538290788
+OLS_prediction_error_pp,"[−2, −1)",56,901,0.0621531631521
+OLS_prediction_error_pp,"[−1, 0)",370,901,0.410654827969
+OLS_prediction_error_pp,"[0, 1)",357,901,0.396226415094
+OLS_prediction_error_pp,"[1, 2)",84,901,0.0932297447281
+OLS_prediction_error_pp,不小于2,20,901,0.0221975582686

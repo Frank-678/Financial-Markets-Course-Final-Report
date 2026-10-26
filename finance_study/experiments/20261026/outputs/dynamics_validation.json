@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "n_checks": 48,
+  "checks": [
+    {
+      "check": "level_units",
+      "status": "passed"
+    },
+    {
+      "check": "binomial_time_difference_1",
+      "status": "passed"
+    },
+    {
+      "check": "noise_amplification_1",
+      "status": "passed"
+    },
+    {
+      "check": "binomial_time_difference_2",
+      "status": "passed"
+    },
+    {
+      "check": "noise_amplification_2",
+      "status": "passed"
+    },
+    {
+      "check": "binomial_time_difference_3",
+      "status": "passed"
+    },
+    {
+      "check": "noise_amplification_3",
+      "status": "passed"
+    },
+    {
+      "check": "latest_three_differences",
+      "status": "passed"
+    },
+    {
+      "check": "independent_AR1_parameters",
+      "status": "passed"
+    },
+    {
+      "check": "independent_AR1_HAC_standard_errors",
+      "status": "passed"
+    },
+    {
+      "check": "closed_form_equals_recursion",
+      "status": "passed"
+    },
+    {
+      "check": "forward_difference_identity_1",
+      "status": "passed"
+    },
+    {
+      "check": "forward_difference_identity_2",
+      "status": "passed"
+    },
+    {
+      "check": "forward_difference_identity_3",
+      "status": "passed"
+    },
+    {
+      "check": "half_life",
+      "status": "passed"
+    },
+    {
+      "check": "exact_valuation_change_0.5",
+      "status": "passed"
+    },
+    {
+      "check": "exact_valuation_change_1.0",
+      "status": "passed"
+    },
+    {
+      "check": "exact_valuation_change_2.0",
+      "status": "passed"
+    },
+    {
+      "check": "theory_first_three_scaled_derivatives",
+      "status": "passed"
+    },
+    {
+      "check": "polynomial_derivative_1",
+      "status": "passed"
+    },
+    {
+      "check": "polynomial_derivative_2",
+      "status": "passed"
+    },
+    {
+      "check": "polynomial_derivative_3",
+      "status": "passed"
+    },
+    {
+      "check": "independent_derivative_CI_1",
+      "status": "passed"
+    },
+    {
+      "check": "independent_derivative_CI_2",
+      "status": "passed"
+    },
+    {
+      "check": "independent_derivative_CI_3",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_reconstruction_1",
+      "status": "passed"
+    },
+    {
+      "check": "probability_weights_sum_1",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_times_1",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_bin_counts_1",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_probability_sum_1",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_reconstruction_2",
+      "status": "passed"
+    },
+    {
+      "check": "probability_weights_sum_2",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_times_2",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_bin_counts_2",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_probability_sum_2",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_reconstruction_3",
+      "status": "passed"
+    },
+    {
+      "check": "probability_weights_sum_3",
+      "status": "passed"
+    },
+    {
+      "check": "scenario_times_3",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_bin_counts_3",
+      "status": "passed"
+    },
+    {
+      "check": "distribution_probability_sum_3",
+      "status": "passed"
+    },
+    {
+      "check": "coverage_uses_only_known_errors",
+      "status": "passed"
+    },
+    {
+      "check": "coverage_calculation",
+      "status": "passed"
+    },
+    {
+      "check": "all_empirical_backtest_quantiles",
+      "status": "passed"
+    },
+    {
+      "check": "four_new_figure_files",
+      "status": "passed"
+    },
+    {
+      "check": "no_hidden_control_characters_README.md",
+      "status": "passed"
+    },
+    {
+      "check": "no_unexpanded_template_README.md",
+      "status": "passed"
+    },
+    {
+      "check": "no_hidden_control_characters_mathematical_dynamics.md",
+      "status": "passed"
+    },
+    {
+      "check": "no_unexpanded_template_mathematical_dynamics.md",
+      "status": "passed"
+    }
+  ],
+  "scope": "Independent finite differences, statsmodels derivative contrasts, AR1 recursion, exact empirical probabilities and historical quantiles. Mathematical rendering and visual checks are separate."
+}

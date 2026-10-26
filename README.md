@@ -1,9 +1,12 @@
 # 分析、公式、代码与图表
 
-保存当前[半导体报告](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)的分析过程、复算代码和校验结果，同时保留两轮既有研究的完整统计材料。历史样本截至2025年。
+保存当前[半导体报告](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告.md)的分析过程、复算代码和校验结果，同时保留两轮既有研究的完整统计材料。股票历史样本截至2025年；新增月营收截至2026年9月。
 
 | 入口 | 内容 |
 | --- | --- |
+| [2026-10-26扩展实验](finance_study/experiments/20261026/README.md) | 18幅新图、非线性检验、机器学习比较与未来营收试算 |
+| [幅度、速度、加速度与分布](finance_study/experiments/20261026/mathematical_dynamics.md) | 各阶导数、具体幅度、动态闭式解与概率表 |
+| [已执行研究笔记本](finance_study/experiments/20261026/research_notebook.ipynb) | 13个计算单元、可编辑代码与全部图表 |
 | [当前报告分析过程](docs/report_analysis_process.md) | 数据选择、模型、结果解释及逐项复核范围 |
 | [当前报告复核脚本](finance_study/extension/verify_report.py) | 离线重估核心事件模型与纯价格留出模型 |
 | [当前报告复核结果](finance_study/extension/outputs/report_verification/verification.json) | 7类校验、冻结来源及运行环境 |
@@ -54,3 +57,4 @@ python extension/run_analysis.py
 [详尽研究版](https://github.com/Frank-678/Financial-Markets-Course-Final-Report/blob/REPORT/finance_study/outputs/金融市场学_半导体跨市场定价报告_详尽研究版.md) · [分析过程](docs/report_analysis_process.md) · [18张表及校验](finance_study/extension/outputs/extended_report_evidence/)
 
 从finance_study运行 `python extension/build_extended_tables.py` 可从冻结结果重建证据表。该步骤不重估模型，不刷新数据；完整重估仍按上文管线执行。
+

@@ -1,0 +1,202 @@
+{
+  "daily": {
+    "selected_model_by_pre2022_cv": "MLP",
+    "selected_parameters": {
+      "OLS": null,
+      "Ridge": 100.0,
+      "QuadraticRidge": 100.0,
+      "HistGB": 3,
+      "MLP": 10.0
+    },
+    "benchmark_mean": 0.11192000299346365,
+    "n_test": 901,
+    "n_train_2021": 1865
+  },
+  "monthly": {
+    "selected_model_by_2018_2021_cv": "GrowthAR1",
+    "latest_observed_month": "2026-09",
+    "forecast_issue_date": "2026-10-26",
+    "n_historical": 165,
+    "point_type": "log-scale central/median-type"
+  },
+  "status": "completed",
+  "exploratory": true,
+  "protocol_sha256": "4a0358885a39e2f416833c5c9b81c6ffb6ddb12cd852072464ee607b0bd474d8",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "warnings": [
+    {
+      "model": "MLP",
+      "param": 1.0,
+      "training_end": "2018-12-28",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 1.0,
+      "training_end": "2019-12-31",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 1.0,
+      "training_end": "2020-12-31",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 10.0,
+      "training_end": "2021-12-30",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 10.0,
+      "training_end": "2022-12-30",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 10.0,
+      "training_end": "2023-12-29",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "model": "MLP",
+      "param": 10.0,
+      "training_end": "2024-12-31",
+      "message": "lbfgs failed to converge after 1200 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1200).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    }
+  ],
+  "checks": [
+    {
+      "check": "source_fred_DGS10.csv",
+      "status": "passed",
+      "git_blob": "c548e0d13b282241f416c20247f999acb856d5ab",
+      "sha256": "9668f17e82736bd32367c946b215f5055059ca785daa73f571500a5e60e59817"
+    },
+    {
+      "check": "source_tsmc_monthly_revenue.csv",
+      "status": "passed",
+      "git_blob": "723b284cf5c9a20a2c2cbe1b6efb995e8a69df6d",
+      "sha256": "d2ae02f2bfaa4e2e7cfd4677f9fec6ab79dc7a9a5fe675596fa627a2e1aa8693"
+    },
+    {
+      "check": "source_TSMC_intraday_panel.csv",
+      "status": "passed",
+      "git_blob": "f2c3e913ec922d6b515957a9099652c673bef65c",
+      "sha256": "f9f69e29da79d87bc10add73c0d3a93fa598d71090607bb2b2f3efca15efa3f6"
+    },
+    {
+      "check": "source_fred_VIXCLS.csv",
+      "status": "passed",
+      "git_blob": "c506bd82e67e2aa66d8d08659332d8fd8b852141",
+      "sha256": "5fd67791b652849fb4d8e5df2e47e3cf4dbe9d14c4e01f3dfe755869f9739feb"
+    },
+    {
+      "check": "source_policy_robust_panel.csv",
+      "status": "passed",
+      "git_blob": "c985ab84593c3290dceaa07c149825596e1c5649",
+      "sha256": "2bd5e9085f757fe3ab4d680524bc3c487f64c243ffb2967d09a32aa479e128fb"
+    },
+    {
+      "check": "source_revenue_event_panel.csv",
+      "status": "passed",
+      "git_blob": "8cb7964e0cb2a6c13584465991a1b6cb12a359da",
+      "sha256": "e7d54f80176acfa22fb0e4bc3ed1fe4c6545d1cb526eec01ab910c082d35e1cf"
+    },
+    {
+      "check": "source_verify_report.py",
+      "status": "passed",
+      "git_blob": "cb10caa93d2cbff843af19a964e8bba11f6e5ea9",
+      "sha256": "900f78cdbb5eda1b0686a678bc8b06ab86c00220e6d71b17df6ca8faecdb9a57"
+    },
+    {
+      "check": "revenue_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "policy_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "daily_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "yield_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "vix_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_unique_dates",
+      "status": "passed"
+    },
+    {
+      "check": "prior_yield_strictly_prior",
+      "status": "passed"
+    },
+    {
+      "check": "prior_vix_strictly_prior",
+      "status": "passed"
+    },
+    {
+      "check": "13_predeclared_added_term_tests",
+      "status": "passed"
+    },
+    {
+      "check": "reproduce_original_901_day_holdout",
+      "status": "passed",
+      "rmse": 0.9901124631000213,
+      "r2": 0.6503611154912763
+    },
+    {
+      "check": "daily_train_precedes_2022",
+      "status": "passed"
+    },
+    {
+      "check": "daily_train_precedes_2023",
+      "status": "passed"
+    },
+    {
+      "check": "daily_train_precedes_2024",
+      "status": "passed"
+    },
+    {
+      "check": "daily_train_precedes_2025",
+      "status": "passed"
+    },
+    {
+      "check": "all_daily_forecasts_after_training",
+      "status": "passed"
+    },
+    {
+      "check": "all_models_same_901_dates",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_complete_2013_to_202609",
+      "status": "passed"
+    },
+    {
+      "check": "new_source_sum",
+      "status": "passed"
+    },
+    {
+      "check": "forecast_unobserved_targets",
+      "status": "passed"
+    },
+    {
+      "check": "monthly_interval_order",
+      "status": "passed"
+    }
+  ]
+}

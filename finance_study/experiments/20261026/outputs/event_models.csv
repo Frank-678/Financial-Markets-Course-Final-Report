@@ -1,0 +1,16 @@
+family,outcome,model,n,r2
+revenue,TSM,linear,142,0.712584244983
+revenue,TSM,quadratic,142,0.712641947615
+revenue,TSM,cubic,142,0.722563446363
+revenue,TSM,asymmetric,142,0.712952903046
+revenue,TSM,yield_state,142,0.739372355424
+revenue,ASML,linear,142,0.797122544527
+revenue,ASML,quadratic,142,0.798293705875
+revenue,ASML,cubic,142,0.798307573397
+revenue,ASML,asymmetric,142,0.79731072686
+revenue,ASML,yield_state,142,0.800163867735
+policy,TSM,linear,133,0.0880146611444
+policy,TSM,quadratic,133,0.0901995915357
+policy,TSM,cubic,133,0.104163676615
+policy,TSM,asymmetric,133,0.0889442078108
+policy,TSM,volatility_state,133,0.100868222722
